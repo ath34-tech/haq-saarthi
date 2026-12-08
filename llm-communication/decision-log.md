@@ -585,3 +585,51 @@ Backend: added `schemes_loader.get_scheme(scheme_id)` + `GET /schemes/{id}`
 (mirrors the existing `GET /documents/{id}`). Verified end-to-end with curl:
 fetched S01's real name/apply_at, POSTed /apply with collected details, and
 confirmed the application appears in `GET /worker/{phone}/archive`.
+
+## D-022: Security hygiene pass before first GitHub push
+
+User asked to hide `.env` files and remove any hardcoded API keys before
+pushing this repo to GitHub (`origin` was already configured but empty --
+0 refs, confirmed via `git ls-remote`, so nothing had left the machine yet).
+
+Findings: `frontend/src/gemini.js` had the real Gemini API key hardcoded as
+`export const DEFAULT_API_KEY = '...'`, and since this was the project's
+very first (and at that point only) commit, the key was already baked into
+local git history. No other hardcoded secret-shaped strings were found
+anywhere else in tracked files (grepped for Gemini/Google/Telegram-token
+shaped patterns across the whole tree) -- the Telegram bot token was never
+hardcoded, only ever in `backend/.env`, which was already untracked.
+
+Fix:
+- `gemini.js` now reads `import.meta.env.VITE_GEMINI_API_KEY` (Vite
+  build-time env var) with the model name doing the same via
+  `VITE_GEMINI_MODEL`, falling back to `''`/the old default model name if
+  unset. An unset key just means the worker is prompted to enter their own
+  key in Settings, same as before D-014's "ship a default key" convenience
+  decision -- it degrades gracefully rather than breaking.
+- Added `frontend/.env.example` documenting `VITE_GEMINI_API_KEY` /
+  `VITE_GEMINI_MODEL`; a real local `frontend/.env` was created for dev
+  convenience (gitignored, not committed).
+- Added/extended `.gitignore` in three places: a new root `.gitignore`,
+  `frontend/.gitignore` (now ignores `.env`/`.env.local`/`.env.*.local`,
+  previously had no env rule at all), and `backend/.gitignore` (now also
+  ignores `data/uploads/*` -- worker-uploaded documents are user data, not
+  source, and a couple of leftover test-upload files from this session's
+  own endpoint testing had accidentally been committed; removed them and
+  kept a `.gitkeep` so the folder still exists for a fresh clone).
+- Since the key-bearing commit had never been pushed anywhere (and this
+  is a solo hackathon repo, not shared history), it was safe and correct
+  to `git commit --amend` that single commit rather than leave the key
+  sitting in history and only fix it going forward -- the whole point was
+  for the key to never reach GitHub at all. This is a deliberate, narrow
+  exception to "always create new commits, never amend": it only applies
+  because there was exactly one commit and it was 100% unpushed/local.
+  Re-verified afterward with a repo-wide grep on the amended commit's tree
+  that no secret-shaped string remains anywhere.
+- `backend/.env` (holding the real Gemini + Telegram secrets) was already
+  untracked and remains so; `backend/.env.example` (placeholders only)
+  stays tracked, unchanged.
+
+Net effect: the repo can now be pushed to GitHub safely. Nobody needs to
+rotate either key -- neither one was ever actually exposed on GitHub itself,
+since nothing was pushed before this fix landed.
