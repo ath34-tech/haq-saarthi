@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# Env files / secrets
+.env
+.env.local
+.env.*.local
+
+# Databases
+*.db
+
+# OS/editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea

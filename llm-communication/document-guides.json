@@ -1,0 +1,1510 @@
+{
+  "_meta": {
+    "purpose": "A-to-Z guide for every document referenced across the 17 UPBOCW schemes. One source of truth, used three ways: (1) static blog pages for humans, (2) structured instructions fed to the LLM so it can tell a worker exactly where to go and what to do, (3) backend API for the frontend to fetch on demand.",
+    "maintained_by": "Claude",
+    "total_documents": 21,
+    "field_notes": "Every *_hi field is deliberately Hindi/Hinglish (the chatbot speaks Hindi to workers). Field names and this meta block are English for Codex."
+  },
+  "document_guides": [
+    {
+      "id": "labour_card",
+      "name_hi": "श्रमिक पंजीकरण कार्ड (यूपीबीओसीडब्ल्यू लेबर कार्ड)",
+      "name_en": "UPBOCW Labour Registration Card",
+      "kya_hai_hi": "यह उत्तर प्रदेश भवन एवं अन्य सन्निर्माण कर्मकार कल्याण बोर्ड (यूपीबीओसीडब्ल्यू) द्वारा जारी पहचान पत्र है, जो यह प्रमाणित करता है कि आप एक पंजीकृत निर्माण श्रमिक हैं।",
+      "kyun_zaroori_hai_hi": "यह सबसे ज़रूरी दस्तावेज़ है — श्रमिक कार्ड के बिना यूपीबीओसीडब्ल्यू की कोई भी योजना नहीं मिलेगी। यह सभी 17 योजनाओं का प्रवेश द्वार है।",
+      "kahan_banta_hai": [
+        "ऑनलाइन: upbocw.in वेबसाइट पर 'लेबर रजिस्ट्रेशन/करेक्शन' सेक्शन में",
+        "नज़दीकी सीएससी (कॉमन सर्विस सेंटर) / जन सेवा केंद्र पर",
+        "ज़िला श्रम कार्यालय (श्रम विभाग) में जाकर ऑफ़लाइन भी आवेदन कर सकते हैं"
+      ],
+      "zaroori_dastavez": [
+        "आधार कार्ड",
+        "बैंक पासबुक (पहला पेज, खाता संख्या सहित)",
+        "2 पासपोर्ट साइज़ फ़ोटो",
+        "मोबाइल नंबर (ओटीपी के लिए)",
+        "स्व-घोषणा कि पिछले 12 महीनों में 90 दिन निर्माण कार्य किया है"
+      ],
+      "process_steps": [
+        "नज़दीकी सीएससी/जन सेवा केंद्र जाएँ या खुद upbocw.in वेबसाइट खोलें",
+        "'लेबर रजिस्ट्रेशन/करेक्शन' विकल्प पर क्लिक करें",
+        "आधार नंबर डालें — मोबाइल पर ओटीपी आएगा, उससे सत्यापित करें",
+        "फॉर्म में नाम, उम्र, पता, काम का प्रकार और 90 दिन का स्व-घोषणा पत्र भरें",
+        "आधार, बैंक पासबुक और फ़ोटो अपलोड/जमा करें",
+        "पंजीकरण शुल्क जमा करें (सीएससी पर नकद या ऑनलाइन)",
+        "आवेदन रसीद/पावती संख्या ज़रूर प्रिंट या सेव करें",
+        "15-30 दिन में सत्यापन होने के बाद श्रमिक कार्ड बन जाता है — एसएमएस या पोर्टल पर स्थिति देख सकते हैं",
+        "कार्ड मिलने के बाद हर साल नवीनीकरण कराना ज़रूरी है"
+      ],
+      "samay_lagta_hai": "15 से 30 दिन",
+      "fees_hi": "पंजीकरण: ₹20-50 | हर साल नवीनीकरण: ₹20-100 (सही शुल्क सीएससी/श्रम कार्यालय में पता करें)",
+      "online_portal": "upbocw.in",
+      "tips_hi": [
+        "अगर खुद ऑनलाइन नहीं कर पा रहे, सीएससी वालों से मदद लें — वे यह फॉर्म रोज़ भरते हैं",
+        "90 दिन का प्रमाण कोई सरकारी दस्तावेज़ नहीं होता, यह स्व-घोषणा है — लेकिन झूठ न बोलें",
+        "कार्ड की वैधता खत्म होने से पहले नवीनीकरण ज़रूर कराएँ, वरना योजनाएँ रुक सकती हैं"
+      ],
+      "llm_instruction_hi": "Agar worker ke paas Labour Card nahi hai, sabse pehle unhe yeh banwane ko kahiye — bina iske koi scheme nahi milegi. Boliye: 'Aapko sabse pehle Labour Card banwana hoga. Apne Aadhaar card, bank passbook aur 2 photo lekar nazdeeki CSC (Jan Seva Kendra) jaiye, ya khud upbocw.in par online apply kar sakte hain. 15-30 din mein ban jaayega.'",
+      "name_hinglish": "Labour Card / UPBOCW Panjikaran Card",
+      "kya_hai_hinglish": "Yeh UP Building and Other Construction Workers Welfare Board (UPBOCW) dwara jaari identity card hai jo pramanit karta hai ki aap ek registered construction worker hain.",
+      "kya_hai_en": "This is an identity card issued by the UP Building and Other Construction Workers Welfare Board (UPBOCW) that certifies you are a registered construction worker.",
+      "kyun_zaroori_hai_hinglish": "Yeh sabse zaroori document hai — bina Labour Card ke koi bhi UPBOCW yojana nahi milegi. Yeh sabhi 17 schemes ka gateway hai.",
+      "kyun_zaroori_hai_en": "This is the single most important document — without the Labour Card, none of the UPBOCW schemes are available to you. It is the gateway to all 17 schemes.",
+      "fees_hinglish": "Registration: Rs 20-50 | Har saal renewal: Rs 20-100 (exact fee CSC/Labour Office mein confirm karein)",
+      "fees_en": "Registration: Rs 20-50 | Annual renewal: Rs 20-100 (confirm the exact fee at the CSC/Labour Office)",
+      "tips_hinglish": [
+        "Agar khud online nahi kar paate, CSC walon se madad lein — woh is form ko roz banate hain",
+        "90 din ka proof koi official document nahi hota, yeh self-declaration hai — lekin jhooth mat bolein",
+        "Card expire hone se pehle renewal zaroor karwayein, warna schemes rukh sakti hain"
+      ],
+      "tips_en": [
+        "If you can't do it online yourself, ask the CSC staff for help — they fill this form every day",
+        "The 90-day proof isn't an official document, it's a self-declaration — but don't lie on it",
+        "Renew the card before it expires, otherwise your scheme benefits may stop"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Online: upbocw.in website par 'Labour Registration/Correction' section",
+        "Nazdeeki CSC (Common Service Centre) / Jan Seva Kendra",
+        "District Labour Office (Shram Vibhag) mein jaake offline bhi apply kar sakte hain"
+      ],
+      "kahan_banta_hai_en": [
+        "Online: through the 'Labour Registration/Correction' section on the upbocw.in website",
+        "At the nearest CSC (Common Service Centre) / Jan Seva Kendra",
+        "You can also apply offline at the District Labour Office (Shram Vibhag)"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Aadhaar card",
+        "Bank passbook (pehla page, account number ke saath)",
+        "2 passport size photo",
+        "Mobile number (OTP ke liye)",
+        "Self-declaration ki pichle 12 mahine mein 90 din construction kaam kiya hai"
+      ],
+      "zaroori_dastavez_en": [
+        "Aadhaar card",
+        "Bank passbook (first page, with account number)",
+        "2 passport-size photos",
+        "Mobile number (for OTP)",
+        "Self-declaration that you have done 90 days of construction work in the last 12 months"
+      ],
+      "process_steps_hinglish": [
+        "Nazdeeki CSC/Jan Seva Kendra jaayein ya khud upbocw.in website kholen",
+        "'Labour Registration/Correction' option par click karein",
+        "Aadhaar number dalein — mobile par OTP aayega, usse verify karein",
+        "Form mein naam, umar, pata, kaam ka prakar, 90 din ka self-declaration bharein",
+        "Aadhaar, bank passbook aur photo upload/jama karein",
+        "Registration fee jama karein (CSC par cash ya online)",
+        "Application receipt/acknowledgment number zaroor print/save karein",
+        "15-30 din mein verification hone ke baad Labour Card ban jaata hai — SMS ya portal par status check kar sakte hain",
+        "Card milne ke baad har saal renewal karwana zaroori hai"
+      ],
+      "process_steps_en": [
+        "Go to the nearest CSC/Jan Seva Kendra, or open the upbocw.in website yourself",
+        "Click on the 'Labour Registration/Correction' option",
+        "Enter your Aadhaar number — you'll get an OTP on your mobile, verify with it",
+        "Fill in the form with your name, age, address, type of work, and the 90-day self-declaration",
+        "Upload/submit your Aadhaar, bank passbook and photo",
+        "Pay the registration fee (cash or online at the CSC)",
+        "Make sure to print or save the application receipt/acknowledgment number",
+        "The Labour Card is issued after verification in 15-30 days — you can check status by SMS or on the portal",
+        "Once you get the card, you must renew it every year"
+      ],
+      "samay_lagta_hai_hinglish": "15 se 30 din",
+      "samay_lagta_hai_en": "15 to 30 days"
+    },
+    {
+      "id": "aadhaar",
+      "name_hi": "आधार कार्ड",
+      "name_en": "Aadhaar Card",
+      "kya_hai_hi": "भारतीय विशिष्ट पहचान प्राधिकरण (यूआईडीएआई) द्वारा जारी 12 अंकों की विशिष्ट पहचान संख्या। यह सबसे बुनियादी और सबसे ज़्यादा माँगा जाने वाला दस्तावेज़ है।",
+      "kyun_zaroori_hai_hi": "हर सरकारी योजना, श्रमिक कार्ड, बैंक खाता — सबके लिए आधार ज़रूरी है। यह पहचान का सबसे मज़बूत प्रमाण है।",
+      "kahan_banta_hai": [
+        "नज़दीकी आधार सेवा केंद्र पर",
+        "कुछ बैंक शाखाओं में जहाँ आधार नामांकन होता है",
+        "सीएससी (कॉमन सर्विस सेंटर) भी नया आधार बनवाने या सुधार में मदद करते हैं"
+      ],
+      "zaroori_dastavez": [
+        "कोई भी पता प्रमाण (राशन कार्ड, वोटर आईडी, बिजली/पानी का बिल, बैंक पासबुक)",
+        "एक पासपोर्ट साइज़ फ़ोटो (केंद्र पर भी खींची जाती है)",
+        "मोबाइल नंबर (ओटीपी के लिए)"
+      ],
+      "process_steps": [
+        "uidai.gov.in या mAadhaar ऐप पर अपॉइंटमेंट बुक करें (या बिना अपॉइंटमेंट भी केंद्र पर जा सकते हैं, लेकिन इंतज़ार लंबा हो सकता है)",
+        "अपने पता प्रमाण के साथ आधार सेवा केंद्र जाएँ",
+        "बायोमेट्रिक्स लिए जाते हैं — दसों उँगलियों के फिंगरप्रिंट और आँखों का आइरिस स्कैन",
+        "फ़ोटो केंद्र पर ही खींची जाती है",
+        "फॉर्म जमा करने के बाद पावती पर्ची मिलती है — उसमें नामांकन संख्या होती है",
+        "60-90 दिन में आधार कार्ड डाक से घर के पते पर आ जाता है",
+        "uidai.gov.in पर नामांकन संख्या से स्थिति देख सकते हैं, और ई-आधार (पीडीएफ) भी डाउनलोड कर सकते हैं"
+      ],
+      "samay_lagta_hai": "60-90 दिन (नया बनवाने में)",
+      "fees_hi": "नया आधार बनवाना निःशुल्क है। पता/मोबाइल नंबर अपडेट करने का शुल्क लगभग ₹50 है।",
+      "online_portal": "uidai.gov.in",
+      "tips_hi": [
+        "अगर मोबाइल नंबर आधार से लिंक नहीं है, पहले वही अपडेट कराएँ — वरना ओटीपी आधारित काम नहीं हो पाएँगे",
+        "ई-आधार पीडीएफ डाउनलोड करके भी काम चल जाता है जब तक असली कार्ड नहीं आता"
+      ],
+      "llm_instruction_hi": "Agar worker ke paas Aadhaar nahi hai, boliye: 'Aapko Aadhaar card banwana padega — yeh sabse zaroori document hai. Koi bhi address proof (ration card ya bijli bill) aur ek photo lekar nazdeeki Aadhaar Seva Kendra jaiye. 60-90 din mein ghar par aa jaayega.'",
+      "name_hinglish": "Aadhaar Card",
+      "kya_hai_hinglish": "UIDAI (Unique Identification Authority of India) dwara jaari 12-digit ka unique identity number. Yeh sabse basic aur sabse zyada maanga jaane wala document hai.",
+      "kya_hai_en": "A 12-digit unique identity number issued by the Unique Identification Authority of India (UIDAI). It is the most basic and most frequently requested document.",
+      "kyun_zaroori_hai_hinglish": "Har sarkari yojana, Labour Card, bank account — sabke liye Aadhaar zaroori hai. Pehchan ka sabse mazboot praman hai.",
+      "kyun_zaroori_hai_en": "Aadhaar is required for every government scheme, the Labour Card, and bank accounts — it is the strongest proof of identity.",
+      "fees_hinglish": "Naya Aadhaar banwana free hai. Address/mobile number update karne ki fee lagbhag Rs 50 hai.",
+      "fees_en": "Making a new Aadhaar is free. Updating your address/mobile number costs about Rs 50.",
+      "tips_hinglish": [
+        "Agar mobile number Aadhaar se linked nahi hai, pehle wahi update karwayein — warna OTP based kaam nahi ho payenge",
+        "eAadhaar PDF download karke bhi kaam chal jaata hai jab tak original card nahi aata"
+      ],
+      "tips_en": [
+        "If your mobile number isn't linked to Aadhaar, update that first — otherwise OTP-based processes won't work",
+        "Downloading the eAadhaar PDF also works as a stand-in until the physical card arrives"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Nazdeeki Aadhaar Seva Kendra",
+        "Kuch bank branches jahan Aadhaar enrollment hota hai",
+        "CSC (Common Service Centre) bhi naye Aadhaar ya correction mein madad karte hain"
+      ],
+      "kahan_banta_hai_en": [
+        "At the nearest Aadhaar Seva Kendra",
+        "At some bank branches that do Aadhaar enrollment",
+        "CSCs (Common Service Centres) also help with new Aadhaar enrollment or corrections"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Koi bhi address proof (ration card, voter ID, bijli/pani ka bill, bank passbook)",
+        "Ek passport size photo (kendra par bhi kheenchi jaati hai)",
+        "Mobile number (OTP ke liye)"
+      ],
+      "zaroori_dastavez_en": [
+        "Any address proof (ration card, voter ID, electricity/water bill, bank passbook)",
+        "One passport-size photo (also taken at the centre)",
+        "Mobile number (for OTP)"
+      ],
+      "process_steps_hinglish": [
+        "uidai.gov.in ya mAadhaar app par appointment book karein (ya bina appointment bhi kendra par ja sakte hain, lekin wait lamba ho sakta hai)",
+        "Aadhaar Seva Kendra jaayein apne address proof ke saath",
+        "Biometrics liye jaate hain — dus ungliyon ke fingerprint aur aankhon ka iris scan",
+        "Photo khinchi jaati hai kendra par hi",
+        "Form submit karne ke baad acknowledgment slip milti hai — usme enrollment number hota hai",
+        "60-90 din mein Aadhaar card ghar ke address par post se aa jaata hai",
+        "uidai.gov.in par enrollment number se status check kar sakte hain, aur eAadhaar (PDF) bhi download kar sakte hain"
+      ],
+      "process_steps_en": [
+        "Book an appointment on uidai.gov.in or the mAadhaar app (or walk in without an appointment, though the wait may be long)",
+        "Go to the Aadhaar Seva Kendra with your address proof",
+        "Biometrics are taken — fingerprints of all ten fingers and an iris scan",
+        "Your photo is taken at the centre itself",
+        "After submitting the form you get an acknowledgment slip with an enrollment number",
+        "The Aadhaar card arrives by post at your home address in 60-90 days",
+        "You can check status with the enrollment number on uidai.gov.in, and also download the eAadhaar (PDF)"
+      ],
+      "samay_lagta_hai_hinglish": "60-90 din (naya banwane mein)",
+      "samay_lagta_hai_en": "60-90 days (for a new enrollment)"
+    },
+    {
+      "id": "bank_passbook",
+      "name_hi": "बैंक पासबुक",
+      "name_en": "Bank Account Passbook",
+      "kya_hai_hi": "बैंक खाता होने का प्रमाण। सभी सरकारी सहायता (योजना का पैसा) सीधे बैंक खाते में डीबीटी (डायरेक्ट बेनिफिट ट्रांसफर) के ज़रिए आती है।",
+      "kyun_zaroori_hai_hi": "बैंक खाते के बिना किसी भी योजना का पैसा नहीं मिल सकता — सरकार नकद नहीं देती, सब कुछ डीबीटी से आता है।",
+      "kahan_banta_hai": [
+        "कोई भी राष्ट्रीयकृत बैंक (एसबीआई, पीएनबी, बैंक ऑफ़ बड़ौदा, यूनियन बैंक)",
+        "ग्रामीण बैंक (गाँवों में होती है)",
+        "इंडिया पोस्ट पेमेंट्स बैंक (डाकघर में)"
+      ],
+      "zaroori_dastavez": [
+        "आधार कार्ड",
+        "एक पासपोर्ट साइज़ फ़ोटो",
+        "कोई भी पता प्रमाण"
+      ],
+      "process_steps": [
+        "नज़दीकी बैंक शाखा जाएँ (प्रधानमंत्री जन धन योजना के तहत ज़ीरो-बैलेंस खाता भी खुलता है)",
+        "खाता खोलने का फॉर्म भरें, आधार और फ़ोटो जमा करें",
+        "आधार को खाते से सीधे सीडिंग/लिंक कराएँ — यह डीबीटी के लिए ज़रूरी है",
+        "पासबुक उसी दिन या 2-3 दिन में मिल जाती है"
+      ],
+      "samay_lagta_hai": "उसी दिन से 3 दिन तक",
+      "fees_hi": "जन धन योजना के तहत खाता खुलवाना निःशुल्क है (ज़ीरो बैलेंस)",
+      "online_portal": null,
+      "tips_hi": [
+        "जन धन योजना (पीएमजेडीवाई) का खाता माँगिए — इसमें न्यूनतम बैलेंस नहीं रखना पड़ता",
+        "आधार सीडिंग ज़रूर कराएँ, वरना योजना का पैसा खाते में नहीं आएगा"
+      ],
+      "llm_instruction_hi": "Agar worker ke paas bank account nahi hai, boliye: 'Aapko bank account khulwana zaroori hai, kyunki yojana ka paisa seedhe bank mein aata hai. Nazdeeki bank mein Aadhaar aur photo lekar jaiye aur Jan Dhan Yojana ka zero-balance account khulwayein. Aadhaar ko account se link karwana mat bhoolein.'",
+      "name_hinglish": "Bank Passbook",
+      "kya_hai_hinglish": "Bank account hone ka praman. Sabhi sarkari sahayata (scheme ka paisa) seedhe bank account mein DBT (Direct Benefit Transfer) ke through aati hai.",
+      "kya_hai_en": "Proof that you have a bank account. All government assistance (scheme money) is paid directly into the bank account through DBT (Direct Benefit Transfer).",
+      "kyun_zaroori_hai_hinglish": "Bina bank account ke koi bhi yojana ka paisa nahi mil sakta — sarkar cash nahi deti, sab DBT se aata hai.",
+      "kyun_zaroori_hai_en": "Without a bank account, no scheme's money can reach you — the government doesn't give cash, everything comes through DBT.",
+      "fees_hinglish": "Jan Dhan Yojana ke tahat account khulwana free hai (zero balance)",
+      "fees_en": "Opening an account under Jan Dhan Yojana is free (zero balance)",
+      "tips_hinglish": [
+        "Jan Dhan Yojana (PMJDY) account mangiye — isme minimum balance nahi rakhna padta",
+        "Aadhaar seeding zaroor karwayein, warna scheme ka paisa account mein nahi aayega"
+      ],
+      "tips_en": [
+        "Ask specifically for a Jan Dhan Yojana (PMJDY) account — it doesn't require a minimum balance",
+        "Make sure Aadhaar seeding is done, otherwise scheme money won't reach your account"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Koi bhi nationalized bank (SBI, PNB, Bank of Baroda, Union Bank)",
+        "Gramin Bank (gaon mein hoti hai)",
+        "India Post Payments Bank (post office mein)"
+      ],
+      "kahan_banta_hai_en": [
+        "Any nationalised bank (SBI, PNB, Bank of Baroda, Union Bank)",
+        "Regional Rural Bank (found in villages)",
+        "India Post Payments Bank (at the post office)"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Aadhaar card",
+        "Ek passport size photo",
+        "Koi bhi address proof"
+      ],
+      "zaroori_dastavez_en": [
+        "Aadhaar card",
+        "One passport-size photo",
+        "Any address proof"
+      ],
+      "process_steps_hinglish": [
+        "Nazdeeki bank branch jaayein (Pradhan Mantri Jan Dhan Yojana ke tahat zero-balance account bhi khulta hai)",
+        "Account opening form bharein, Aadhaar aur photo jama karein",
+        "Aadhaar ko account se seedhe seeding/link karwayein — yeh DBT ke liye zaroori hai",
+        "Passbook usi din ya 2-3 din mein mil jaati hai"
+      ],
+      "process_steps_en": [
+        "Go to the nearest bank branch (a zero-balance account can also be opened under Pradhan Mantri Jan Dhan Yojana)",
+        "Fill in the account-opening form and submit your Aadhaar and photo",
+        "Get your Aadhaar seeded/linked directly to the account — this is required for DBT",
+        "The passbook is issued the same day or within 2-3 days"
+      ],
+      "samay_lagta_hai_hinglish": "Same day se 3 din",
+      "samay_lagta_hai_en": "Same day to 3 days"
+    },
+    {
+      "id": "death_certificate",
+      "name_hi": "मृत्यु प्रमाण-पत्र",
+      "name_en": "Death Certificate",
+      "kya_hai_hi": "रजिस्ट्रार ऑफ़ बर्थ्स एंड डेथ्स द्वारा जारी आधिकारिक दस्तावेज़ जो किसी व्यक्ति की मृत्यु को पंजीकृत करता है।",
+      "kyun_zaroori_hai_hi": "परिवार को दुर्घटना/मृत्यु सहायता योजना का पैसा लेने के लिए यह प्रमाण-पत्र दिखाना ज़रूरी है।",
+      "kahan_banta_hai": [
+        "अगर अस्पताल में मृत्यु हुई हो: अस्पताल खुद सीआरएस (सिविल रजिस्ट्रेशन सिस्टम) में रिपोर्ट करता है",
+        "अगर घर/गाँव में मृत्यु हुई हो: ग्राम प्रधान या ग्राम पंचायत सचिव को 21 दिन के अंदर सूचित करना होता है",
+        "शहर में: नगर निगम/नगर पालिका के रजिस्ट्रार कार्यालय में"
+      ],
+      "zaroori_dastavez": [
+        "मृत्यु का अस्पताल प्रमाण, या दो गवाहों का बयान (अगर घर में मृत्यु हुई हो)",
+        "मृतक का आधार कार्ड",
+        "आवेदन करने वाले का पहचान प्रमाण"
+      ],
+      "process_steps": [
+        "edistrict.up.gov.in पर 'ई-साथी' से लॉगिन करें, या नज़दीकी सीएससी जाएँ",
+        "मृत्यु पंजीकरण फॉर्म भरें — मृत्यु की तारीख, जगह, कारण",
+        "ज़रूरी दस्तावेज़ अपलोड/जमा करें",
+        "अस्पताल या ग्राम पंचायत से सत्यापन होता है",
+        "प्रमाण-पत्र ऑनलाइन पोर्टल से डाउनलोड या प्रिंट कर सकते हैं"
+      ],
+      "samay_lagta_hai": "7-15 दिन (अगर 21 दिन के अंदर रिपोर्ट हो)",
+      "fees_hi": "21 दिन के अंदर रिपोर्ट करने पर निःशुल्क। देरी से करने पर विलंब शुल्क और शपथ-पत्र लगता है।",
+      "online_portal": "edistrict.up.gov.in",
+      "tips_hi": [
+        "21 दिन के अंदर पंजीकरण कराना बहुत ज़रूरी है — इससे शुल्क और परेशानी दोनों बचती है",
+        "अगर देर हो गई है तो सीएससी वालों से शपथ-पत्र बनवाने में मदद लें"
+      ],
+      "llm_instruction_hi": "Mrityu praman-patra ke liye boliye: 'Agar hospital mein mrityu hui thi, hospital khud report karta hai. Agar ghar mein hui thi, 21 din ke andar Gram Pradhan ko batayein. Certificate edistrict.up.gov.in se ya CSC jaake mil jaayega.'",
+      "name_hinglish": "Mrityu Praman-Patra",
+      "kya_hai_hinglish": "Registrar of Births & Deaths dwara jaari official document jo kisi vyakti ki mrityu ko register karta hai.",
+      "kya_hai_en": "An official document issued by the Registrar of Births & Deaths that registers a person's death.",
+      "kyun_zaroori_hai_hinglish": "Parivaar ko accident/death sahayata yojana ka paisa lene ke liye yeh praman-patra dikhana zaroori hai.",
+      "kyun_zaroori_hai_en": "The family must show this certificate to receive accident/death assistance scheme money.",
+      "fees_hinglish": "21 din ke andar report karne par free. Der se karne par late fee + affidavit lagta hai.",
+      "fees_en": "Free if reported within 21 days. A late fee plus an affidavit is required if reported late.",
+      "tips_hinglish": [
+        "21 din ke andar register karna bahut zaroori hai — isse fees aur jhanjhat dono bachte hain",
+        "Agar der ho gayi hai to CSC walon se affidavit banwane mein madad lein"
+      ],
+      "tips_en": [
+        "Registering within 21 days is very important — it avoids both fees and hassle",
+        "If it's already late, get help from CSC staff to prepare the affidavit"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Agar hospital mein mrityu hui ho: hospital khud CRS (Civil Registration System) mein report karta hai",
+        "Agar ghar/gaon mein mrityu hui ho: Gram Pradhan ya Gram Panchayat Sachiv ko 21 din ke andar report karna hota hai",
+        "Shehar mein: Nagar Nigam/Nagar Palika ke Registrar office"
+      ],
+      "kahan_banta_hai_en": [
+        "If death occurred in a hospital: the hospital itself reports it in the CRS (Civil Registration System)",
+        "If death occurred at home/in the village: it must be reported to the Gram Pradhan or Gram Panchayat Secretary within 21 days",
+        "In cities: at the Municipal Corporation/Municipality's Registrar office"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Mrityu ka hospital proof, YA do gawahon ka bayan (agar ghar mein mrityu hui ho)",
+        "Mritak ka Aadhaar card",
+        "Application karne wale ka ID proof"
+      ],
+      "zaroori_dastavez_en": [
+        "Hospital proof of death, OR a statement from two witnesses (if death occurred at home)",
+        "The deceased's Aadhaar card",
+        "ID proof of the applicant"
+      ],
+      "process_steps_hinglish": [
+        "edistrict.up.gov.in par 'e-Sathi' se login karein, YA nazdeeki CSC jaayein",
+        "Death Registration form bharein — mrityu ki tareekh, jagah, karan",
+        "Zaroori documents upload/jama karein",
+        "Hospital ya Gram Panchayat se verification hota hai",
+        "Certificate online portal se download ya print kar sakte hain"
+      ],
+      "process_steps_en": [
+        "Log in via 'e-Sathi' on edistrict.up.gov.in, or go to the nearest CSC",
+        "Fill in the death registration form — date, place and cause of death",
+        "Upload/submit the required documents",
+        "Verification is done by the hospital or Gram Panchayat",
+        "You can download or print the certificate from the online portal"
+      ],
+      "samay_lagta_hai_hinglish": "7-15 din (agar 21 din ke andar report ho)",
+      "samay_lagta_hai_en": "7-15 days (if reported within 21 days)"
+    },
+    {
+      "id": "birth_certificate",
+      "name_hi": "जन्म प्रमाण-पत्र",
+      "name_en": "Birth Certificate",
+      "kya_hai_hi": "रजिस्ट्रार ऑफ़ बर्थ्स एंड डेथ्स द्वारा जारी आधिकारिक दस्तावेज़ जो बच्चे के जन्म को पंजीकृत करता है।",
+      "kyun_zaroori_hai_hi": "बच्चे की उम्र का सबसे प्रामाणिक प्रमाण है, स्कूल में दाखिले और कई योजनाओं के लिए ज़रूरी।",
+      "kahan_banta_hai": [
+        "अगर अस्पताल में जन्म हुआ हो: अस्पताल खुद सीआरएस में रिपोर्ट करता है",
+        "अगर घर में जन्म हुआ हो: ग्राम प्रधान/पंचायत सचिव को 21 दिन के अंदर बताएँ",
+        "शहर में: नगर निगम/नगर पालिका"
+      ],
+      "zaroori_dastavez": [
+        "अस्पताल का जन्म रिकॉर्ड, या दो गवाहों का बयान (अगर घर में जन्म हुआ हो)",
+        "माता-पिता का आधार कार्ड"
+      ],
+      "process_steps": [
+        "edistrict.up.gov.in पर 'ई-साथी' से ऑनलाइन आवेदन करें, या सीएससी जाएँ",
+        "जन्म पंजीकरण फॉर्म भरें — जन्म की तारीख, जगह, माता-पिता का नाम",
+        "दस्तावेज़ अपलोड करें",
+        "सत्यापन के बाद प्रमाण-पत्र ऑनलाइन डाउनलोड हो जाता है"
+      ],
+      "samay_lagta_hai": "7-15 दिन (21 दिन के अंदर रिपोर्ट करने पर)",
+      "fees_hi": "21 दिन के अंदर निःशुल्क। देरी से करने पर विलंब शुल्क लगता है।",
+      "online_portal": "edistrict.up.gov.in",
+      "tips_hi": [
+        "जन्म के 21 दिन के अंदर पंजीकरण कराना सबसे आसान रास्ता है",
+        "अगर बच्चा बड़ा हो चुका है और प्रमाण-पत्र नहीं बना, स्कूल के रिकॉर्ड से भी मदद मिल सकती है"
+      ],
+      "llm_instruction_hi": "Janam praman-patra ke liye boliye: 'Agar hospital mein bacche ka janam hua tha, hospital khud report karta hai. Nahi to Gram Pradhan ko batayein. Certificate edistrict.up.gov.in se ya CSC jaake milega.'",
+      "name_hinglish": "Janam Praman-Patra",
+      "kya_hai_hinglish": "Registrar of Births & Deaths dwara jaari official document jo bacche ke janam ko register karta hai.",
+      "kya_hai_en": "An official document issued by the Registrar of Births & Deaths that registers a child's birth.",
+      "kyun_zaroori_hai_hinglish": "Bacche ki umar ka sabse pramanik praman hai, school admission aur kai yojanaon ke liye zaroori.",
+      "kyun_zaroori_hai_en": "It is the most authoritative proof of a child's age, required for school admission and several schemes.",
+      "fees_hinglish": "21 din ke andar free. Der se karne par late fee lagti hai.",
+      "fees_en": "Free within 21 days. A late fee applies if reported after that.",
+      "tips_hinglish": [
+        "Janam ke 21 din ke andar register karwana sabse aasaan raasta hai",
+        "Agar bacha bada ho chuka hai aur certificate nahi bana, school ke records se bhi help mil sakti hai"
+      ],
+      "tips_en": [
+        "Registering within 21 days of birth is the easiest route",
+        "If the child has already grown up and no certificate was made, school records can also help"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Agar hospital mein janam hua ho: hospital khud report karta hai CRS mein",
+        "Agar ghar mein janam hua ho: Gram Pradhan/Panchayat Sachiv ko 21 din ke andar batayein",
+        "Shehar mein: Nagar Nigam/Nagar Palika"
+      ],
+      "kahan_banta_hai_en": [
+        "If birth occurred in a hospital: the hospital itself reports it in the CRS",
+        "If birth occurred at home: inform the Gram Pradhan/Panchayat Secretary within 21 days",
+        "In cities: Municipal Corporation/Municipality"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Hospital ka birth record, YA do gawahon ka bayan (ghar mein janam ho to)",
+        "Maata-Pita ka Aadhaar card"
+      ],
+      "zaroori_dastavez_en": [
+        "Hospital birth record, OR a statement from two witnesses (if birth occurred at home)",
+        "Parents' Aadhaar card"
+      ],
+      "process_steps_hinglish": [
+        "edistrict.up.gov.in par 'e-Sathi' se online apply karein, YA CSC jaayein",
+        "Birth Registration form bharein — janam ki tareekh, jagah, maata-pita ka naam",
+        "Documents upload karein",
+        "Verification ke baad certificate online download ho jaata hai"
+      ],
+      "process_steps_en": [
+        "Apply online via 'e-Sathi' on edistrict.up.gov.in, or go to a CSC",
+        "Fill in the birth registration form — date and place of birth, parents' names",
+        "Upload the documents",
+        "The certificate becomes available to download online after verification"
+      ],
+      "samay_lagta_hai_hinglish": "7-15 din (21 din ke andar report karne par)",
+      "samay_lagta_hai_en": "7-15 days (if reported within 21 days)"
+    },
+    {
+      "id": "disability_certificate",
+      "name_hi": "विकलांगता प्रमाण-पत्र (यूडीआईडी कार्ड)",
+      "name_en": "Disability Certificate / UDID Card",
+      "kya_hai_hi": "मेडिकल बोर्ड द्वारा जारी प्रमाण-पत्र जो विकलांगता का प्रकार और प्रतिशत प्रमाणित करता है।",
+      "kyun_zaroori_hai_hi": "विकलांगता सहायता योजना का लाभ लेने के लिए यह प्रमाण-पत्र दिखाना ज़रूरी है, और उसमें विकलांगता प्रतिशत भी लिखा होना चाहिए।",
+      "kahan_banta_hai": [
+        "ज़िला अस्पताल का मेडिकल बोर्ड",
+        "सीएमओ (मुख्य चिकित्सा अधिकारी) कार्यालय",
+        "ऑनलाइन अपॉइंटमेंट: up-health.in या swavlambancard.gov.in (यूडीआईडी पोर्टल)"
+      ],
+      "zaroori_dastavez": [
+        "आधार कार्ड",
+        "2 पासपोर्ट साइज़ फ़ोटो",
+        "पुराने मेडिकल रिकॉर्ड/रिपोर्ट (अगर हों)"
+      ],
+      "process_steps": [
+        "swavlambancard.gov.in (यूडीआईडी) या up-health.in पर ऑनलाइन पंजीकरण/अपॉइंटमेंट करें",
+        "ज़िला अस्पताल के मेडिकल बोर्ड के सामने पेश हों — इसमें 1-2 डॉक्टर जाँच करते हैं",
+        "डॉक्टर विकलांगता का प्रकार और प्रतिशत आँकते हैं",
+        "प्रमाण-पत्र/यूडीआईडी कार्ड 15-30 दिन में बन जाता है"
+      ],
+      "samay_lagta_hai": "15-30 दिन",
+      "fees_hi": "ज़्यादातर निःशुल्क या मामूली शुल्क (ज़िला अस्पताल में पता करें)",
+      "online_portal": "swavlambancard.gov.in",
+      "tips_hi": [
+        "यूडीआईडी कार्ड एक बार बन जाए तो आजीवन मान्य रहता है (कुछ मामलों में दोबारा जाँच की ज़रूरत होती है)",
+        "विकलांगता 25% से कम होने पर कई योजनाएँ नहीं मिलतीं — मेडिकल बोर्ड से पूरी जाँच कराएँ"
+      ],
+      "llm_instruction_hi": "Viklangta praman-patra ke liye boliye: 'Aapko District Hospital ke Medical Board se disability certificate banwana hoga. swavlambancard.gov.in par appointment book kar sakte hain, ya seedhe District Hospital jaayein. Aadhaar aur photo lekar jaiye. 15-30 din lagte hain.'",
+      "name_hinglish": "Viklangta Praman-Patra (UDID Card)",
+      "kya_hai_hinglish": "Medical Board dwara jaari certificate jo disability ka prakar aur percentage pramanit karta hai.",
+      "kya_hai_en": "A certificate issued by a Medical Board that certifies the type and percentage of disability.",
+      "kyun_zaroori_hai_hinglish": "Disability sahayata yojana ka laabh lene ke liye yeh certificate dikhana zaroori hai, aur usme disability % bhi likha hona chahiye.",
+      "kyun_zaroori_hai_en": "This certificate, stating the disability percentage, must be shown to claim the disability assistance scheme.",
+      "fees_hinglish": "Zyaadatar free ya nominal fee (District Hospital mein confirm karein)",
+      "fees_en": "Mostly free or a nominal fee (confirm at the District Hospital)",
+      "tips_hinglish": [
+        "UDID card ek baar bann jaaye to lifetime valid rehta hai (kuch cases mein re-assessment chahiye hoti hai)",
+        "Disability 25% se kam hone par kai schemes nahi milti — Medical Board se poora assessment karwayein"
+      ],
+      "tips_en": [
+        "Once issued, the UDID card is valid for life (some cases need periodic re-assessment)",
+        "Many schemes aren't available below 25% disability — get a full assessment from the Medical Board"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "District Hospital ka Medical Board",
+        "CMO (Chief Medical Officer) office",
+        "Online appointment: up-health.in ya swavlambancard.gov.in (UDID portal)"
+      ],
+      "kahan_banta_hai_en": [
+        "The Medical Board at the District Hospital",
+        "CMO (Chief Medical Officer) office",
+        "Online appointment: up-health.in or swavlambancard.gov.in (UDID portal)"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Aadhaar card",
+        "2 passport size photo",
+        "Purane medical records/reports (agar hon)"
+      ],
+      "zaroori_dastavez_en": [
+        "Aadhaar card",
+        "2 passport-size photos",
+        "Previous medical records/reports (if any)"
+      ],
+      "process_steps_hinglish": [
+        "swavlambancard.gov.in (UDID) ya up-health.in par online registration/appointment karein",
+        "District Hospital ke Medical Board ke saamne pesh hon — ismein 1-2 doctor check karte hain",
+        "Doctor disability ka prakar aur percentage assess karte hain",
+        "Certificate/UDID card 15-30 din mein ban jaata hai"
+      ],
+      "process_steps_en": [
+        "Register/book an appointment online at swavlambancard.gov.in (UDID) or up-health.in",
+        "Appear before the District Hospital's Medical Board — 1-2 doctors examine you",
+        "Doctors assess the type and percentage of disability",
+        "The certificate/UDID card is issued in 15-30 days"
+      ],
+      "samay_lagta_hai_hinglish": "15-30 din",
+      "samay_lagta_hai_en": "15-30 days"
+    },
+    {
+      "id": "school_enrollment_certificate",
+      "name_hi": "स्कूल नामांकन / बोनाफ़ाइड प्रमाण-पत्र",
+      "name_en": "School Bonafide Certificate",
+      "kya_hai_hi": "स्कूल द्वारा जारी प्रमाण कि बच्चा उस स्कूल में अभी पढ़ रहा है, और किस कक्षा में है।",
+      "kyun_zaroori_hai_hi": "बाल शिक्षा प्रोत्साहन योजना (कक्षा 1-5, 6-8, 9-12) के लिए यह दिखाना ज़रूरी है कि बच्चा स्कूल में नामांकित है।",
+      "kahan_banta_hai": [
+        "बच्चे का अपना स्कूल — प्रधानाचार्य/हेड मास्टर के कार्यालय से"
+      ],
+      "zaroori_dastavez": [
+        "बच्चे की स्कूल आईडी / प्रवेश संख्या",
+        "मौजूदा फ़ीस रसीद (कभी-कभी माँगी जाती है)"
+      ],
+      "process_steps": [
+        "स्कूल के कार्यालय में आवेदन दें (लिखित या निर्धारित फॉर्म पर)",
+        "क्लास टीचर या प्रधानाचार्य से हस्ताक्षर/मुहर कराएँ",
+        "1-3 दिन में प्रमाण-पत्र मिल जाता है"
+      ],
+      "samay_lagta_hai": "1-3 दिन",
+      "fees_hi": "ज़्यादातर निःशुल्क (कुछ स्कूल मामूली शुल्क लेते हैं)",
+      "online_portal": null,
+      "tips_hi": [
+        "हर साल कक्षा बदलने पर नया प्रमाण-पत्र लेना पड़ता है",
+        "स्कूल कार्यालय में सीधे बात करें — ज़्यादा परेशानी नहीं होती"
+      ],
+      "llm_instruction_hi": "School enrollment certificate ke liye boliye: 'Apne bacche ke school jaake Principal ya class teacher se bonafide certificate mangiye. Yeh 1-3 din mein mil jaata hai, zyada tar free hota hai.'",
+      "name_hinglish": "School Enrollment / Bonafide Certificate",
+      "kya_hai_hinglish": "School dwara jaari praman ki bacha us school mein abhi padh raha hai, aur kis class mein hai.",
+      "kya_hai_en": "A certificate issued by the school confirming the child is currently enrolled there, and in which class.",
+      "kyun_zaroori_hai_hinglish": "Bal Shiksha Protsahan Yojana (Class 1-5, 6-8, 9-12) ke liye yeh dikhana zaroori hai ki bacha school mein naamankit hai.",
+      "kyun_zaroori_hai_en": "Required for the Child Education Incentive Scheme (Classes 1-5, 6-8, 9-12) to show the child is enrolled in school.",
+      "fees_hinglish": "Zyaadatar free (kuch school nominal fee lete hain)",
+      "fees_en": "Mostly free (some schools charge a nominal fee)",
+      "tips_hinglish": [
+        "Har saal naya certificate lena padta hai jab class badalti hai",
+        "School office mein seedhe baat karein — zyada jhanjhat nahi hota"
+      ],
+      "tips_en": [
+        "A new certificate is needed every year when the class changes",
+        "Speak directly to the school office — it's usually straightforward"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Bacche ka apna school — Principal/Head Master ke office se"
+      ],
+      "kahan_banta_hai_en": [
+        "The child's own school — from the Principal/Head Master's office"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Bacche ka school ID / admission number",
+        "Current fee receipt (kabhi kabhi mangi jaati hai)"
+      ],
+      "zaroori_dastavez_en": [
+        "Child's school ID / admission number",
+        "Current fee receipt (sometimes required)"
+      ],
+      "process_steps_hinglish": [
+        "School ke office mein application dein (likhit ya prescribed form par)",
+        "Class teacher ya Principal se sign/stamp karwayein",
+        "1-3 din mein certificate mil jaata hai"
+      ],
+      "process_steps_en": [
+        "Submit an application at the school office (written or on a prescribed form)",
+        "Get it signed/stamped by the class teacher or Principal",
+        "The certificate is issued within 1-3 days"
+      ],
+      "samay_lagta_hai_hinglish": "1-3 din",
+      "samay_lagta_hai_en": "1-3 days"
+    },
+    {
+      "id": "land_documents",
+      "name_hi": "ज़मीन के कागज़ात (खतौनी/खसरा)",
+      "name_en": "Land Documents (Khatauni/Khasra)",
+      "kya_hai_hi": "ज़मीन के मालिकाना हक़ का सरकारी रिकॉर्ड — खतौनी (मालिक का नाम) और खसरा (ज़मीन की संख्या/क्षेत्रफल) के रूप में।",
+      "kyun_zaroori_hai_hi": "आवास सहायता योजना (घर बनाने की सहायता) के लिए यह प्रमाणित करना ज़रूरी है कि आपकी अपनी ज़मीन है।",
+      "kahan_banta_hai": [
+        "तहसील कार्यालय (लेखपाल या तहसीलदार से)",
+        "ऑनलाइन: यूपी भूलेख पोर्टल (upbhulekh.gov.in)"
+      ],
+      "zaroori_dastavez": [
+        "खतौनी/खसरा संख्या (अगर पता हो)",
+        "गाँव का नाम, ज़िला",
+        "आधार कार्ड"
+      ],
+      "process_steps": [
+        "upbhulekh.gov.in पर जाएँ, अपना ज़िला, तहसील, गाँव चुनें",
+        "खतौनी या खसरा संख्या से खोजें",
+        "रिकॉर्ड ऑनलाइन दिखेगा — इसमें डाउनलोड/प्रिंट कर सकते हैं",
+        "अगर प्रमाणित/मुहर लगी प्रति चाहिए, तहसील कार्यालय जाकर लेखपाल से माँगें"
+      ],
+      "samay_lagta_hai": "ऑनलाइन तुरंत, प्रमाणित प्रति के लिए 3-7 दिन",
+      "fees_hi": "ऑनलाइन प्रति निःशुल्क, प्रमाणित प्रति के लिए ₹10-30",
+      "online_portal": "upbhulekh.gov.in",
+      "tips_hi": [
+        "अगर अपना खसरा नंबर नहीं पता, ग्राम प्रधान या लेखपाल से पता कर सकते हैं",
+        "ऑनलाइन प्रति ज़्यादातर जगह चल जाती है, लेकिन कुछ योजनाओं में प्रमाणित प्रति माँगी जाती है"
+      ],
+      "llm_instruction_hi": "Zameen ke kagaz ke liye boliye: 'upbhulekh.gov.in website par apna gaon chunke Khatauni nikal sakte hain. Agar certified copy chahiye, Tehsil office jaake Lekhpal se mangiye.'",
+      "name_hinglish": "Zameen ke Kagaz (Khatauni/Khasra)",
+      "kya_hai_hinglish": "Zameen ke malikana haq ka sarkari record — Khatauni (malik ka naam) aur Khasra (zameen ka number/area) ke roop mein.",
+      "kya_hai_en": "The official land-ownership record — the Khatauni (owner's name) and Khasra (land number/area).",
+      "kyun_zaroori_hai_hinglish": "Aawas Sahayata Yojana (ghar banane ki sahayata) ke liye yeh pramanit karna zaroori hai ki aapki apni zameen hai.",
+      "kyun_zaroori_hai_en": "Required for the Housing Assistance Scheme to prove you own your own land.",
+      "fees_hinglish": "Online copy free, certified copy ke liye Rs 10-30",
+      "fees_en": "Online copy is free, a certified copy costs Rs 10-30",
+      "tips_hinglish": [
+        "Agar khud ka Khasra number nahi pata, Gram Pradhan ya Lekhpal se pata kar sakte hain",
+        "Online copy zyadatar jagah chal jaati hai, lekin kuch schemes mein certified copy mangi jaati hai"
+      ],
+      "tips_en": [
+        "If you don't know your Khasra number, you can find out from the Gram Pradhan or Lekhpal",
+        "The online copy is accepted in most places, but some schemes ask for a certified copy"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Tehsil office (Lekhpal ya Tehsildar se)",
+        "Online: UP Bhulekh portal (upbhulekh.gov.in)"
+      ],
+      "kahan_banta_hai_en": [
+        "Tehsil office (from the Lekhpal or Tehsildar)",
+        "Online: UP Bhulekh portal (upbhulekh.gov.in)"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Khatauni/Khasra number (agar pata ho)",
+        "Gaon/village ka naam, district",
+        "Aadhaar card"
+      ],
+      "zaroori_dastavez_en": [
+        "Khatauni/Khasra number (if known)",
+        "Village name, district",
+        "Aadhaar card"
+      ],
+      "process_steps_hinglish": [
+        "upbhulekh.gov.in par jaayein, apna district, tehsil, gaon chunen",
+        "Khatauni ya Khasra number se search karein",
+        "Record online dikhega — ismein download/print kar sakte hain",
+        "Agar certified/stamped copy chahiye, Tehsil office jaakar Lekhpal se mangiye"
+      ],
+      "process_steps_en": [
+        "Go to upbhulekh.gov.in and select your district, tehsil and village",
+        "Search by Khatauni or Khasra number",
+        "The record appears online — you can download or print it",
+        "If you need a certified/stamped copy, visit the Tehsil office and ask the Lekhpal"
+      ],
+      "samay_lagta_hai_hinglish": "Online turant, certified copy ke liye 3-7 din",
+      "samay_lagta_hai_en": "Instant online, 3-7 days for a certified copy"
+    },
+    {
+      "id": "fir_copy",
+      "name_hi": "एफ़आईआर की प्रति",
+      "name_en": "FIR Copy",
+      "kya_hai_hi": "पुलिस थाने में दर्ज प्रथम सूचना रिपोर्ट (एफ़आईआर) की आधिकारिक प्रति।",
+      "kyun_zaroori_hai_hi": "दुर्घटना/मृत्यु से जुड़ी सहायता योजना के लिए यह प्रमाणित करता है कि घटना दुर्घटनावश हुई थी।",
+      "kahan_banta_hai": [
+        "नज़दीकी पुलिस थाना जहाँ घटना हुई थी",
+        "ऑनलाइन: यूपी पुलिस वेबसाइट (uppolice.gov.in)"
+      ],
+      "zaroori_dastavez": [
+        "एफ़आईआर संख्या (अगर पता हो)",
+        "आवेदक का पहचान प्रमाण"
+      ],
+      "process_steps": [
+        "uppolice.gov.in पर एफ़आईआर संख्या से खोजकर प्रति डाउनलोड कर सकते हैं",
+        "नहीं तो सीधे थाने जाकर प्रमाणित प्रति के लिए आवेदन दें"
+      ],
+      "samay_lagta_hai": "ऑनलाइन तुरंत, थाने से 1-3 दिन",
+      "fees_hi": "निःशुल्क या मामूली शुल्क",
+      "online_portal": "uppolice.gov.in",
+      "tips_hi": [
+        "एफ़आईआर संख्या मूल शिकायत की रसीद पर लिखी होती है — उसे सुरक्षित रखें"
+      ],
+      "llm_instruction_hi": "FIR copy ke liye boliye: 'uppolice.gov.in par FIR number se copy download kar sakte hain, ya jis thane mein FIR hui thi wahan jaake certified copy mangiye.'",
+      "name_hinglish": "FIR ki Copy",
+      "kya_hai_hinglish": "Police station mein darj First Information Report ki official copy.",
+      "kya_hai_en": "The official copy of the First Information Report (FIR) filed at a police station.",
+      "kyun_zaroori_hai_hinglish": "Accident/death se judi sahayata yojana ke liye yeh pramanit karta hai ki ghatna accidental thi.",
+      "kyun_zaroori_hai_en": "Confirms, for accident/death assistance schemes, that the incident was accidental.",
+      "fees_hinglish": "Free ya nominal",
+      "fees_en": "Free or a nominal fee",
+      "tips_hinglish": [
+        "FIR number original complaint ki receipt par likha hota hai — usse rakhein"
+      ],
+      "tips_en": [
+        "The FIR number is printed on the original complaint receipt — keep it safe"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Nazdeeki Police Station jahan ghatna hui thi",
+        "Online: UP Police website (uppolice.gov.in)"
+      ],
+      "kahan_banta_hai_en": [
+        "The nearest police station where the incident occurred",
+        "Online: UP Police website (uppolice.gov.in)"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "FIR number (agar pata ho)",
+        "Applicant ka ID proof"
+      ],
+      "zaroori_dastavez_en": [
+        "FIR number (if known)",
+        "Applicant's ID proof"
+      ],
+      "process_steps_hinglish": [
+        "uppolice.gov.in par FIR number se search karke copy download kar sakte hain",
+        "Nahi to seedhe Police Station jaake certified copy ke liye application dein"
+      ],
+      "process_steps_en": [
+        "You can search by FIR number on uppolice.gov.in and download the copy",
+        "Otherwise, go directly to the police station and apply for a certified copy"
+      ],
+      "samay_lagta_hai_hinglish": "Online turant, thane se 1-3 din",
+      "samay_lagta_hai_en": "Instant online, 1-3 days from the station"
+    },
+    {
+      "id": "bpl_card",
+      "name_hi": "बीपीएल कार्ड (गरीबी रेखा प्रमाण-पत्र)",
+      "name_en": "BPL Card (Below Poverty Line Certificate)",
+      "kya_hai_hi": "गरीबी रेखा से नीचे होने का सरकारी प्रमाण। आजकल ज़्यादातर अंत्योदय/प्राथमिकता परिवार राशन कार्ड ही यह काम करता है।",
+      "kyun_zaroori_hai_hi": "पीएम आवास योजना जैसी आवास योजनाओं में यह दिखाना ज़रूरी है कि परिवार गरीबी रेखा से नीचे आता है।",
+      "kahan_banta_hai": [
+        "ब्लॉक विकास कार्यालय",
+        "ग्राम पंचायत / ग्राम प्रधान के माध्यम से",
+        "एसडीएम कार्यालय"
+      ],
+      "zaroori_dastavez": [
+        "आधार कार्ड (पूरे परिवार का)",
+        "राशन कार्ड (अगर हो)",
+        "आय की स्व-घोषणा"
+      ],
+      "process_steps": [
+        "ब्लॉक कार्यालय जाकर बीपीएल/अंत्योदय राशन कार्ड के लिए आवेदन दें",
+        "ग्राम प्रधान से सिफ़ारिश/सत्यापन कराएँ",
+        "एसईसीसी (सामाजिक आर्थिक जाति जनगणना) आँकड़ों से मेल खाने पर स्वीकृति मिलती है",
+        "अगर पुराने तरीक़े से बीपीएल कार्ड नहीं बन रहा, अंत्योदय/प्राथमिकता परिवार राशन कार्ड बनवाएँ — यह समान काम करता है"
+      ],
+      "samay_lagta_hai": "15-30 दिन",
+      "fees_hi": "निःशुल्क या मामूली शुल्क",
+      "online_portal": null,
+      "tips_hi": [
+        "अगर बीपीएल कार्ड उपलब्ध न हो, अंत्योदय राशन कार्ड को वैकल्पिक प्रमाण के रूप में इस्तेमाल कर सकते हैं — ब्लॉक कार्यालय में पुष्टि कर लें"
+      ],
+      "llm_instruction_hi": "BPL card ke liye boliye: 'Apne Block Development Office ya Gram Pradhan ke paas jaake BPL/Antyodaya Ration Card ke liye application dein. Agar BPL nahi milta, Antyodaya Ration Card bhi kaam aata hai — yeh Block office mein confirm kar lijiye.'",
+      "name_hinglish": "BPL Card (Garibi Rekha Praman-Patra)",
+      "kya_hai_hinglish": "Gareebi rekha ke neeche hone ka sarkari praman. Aaj kal zyadatar Antyodaya/Priority Household Ration Card isi ka kaam karta hai.",
+      "kya_hai_en": "Official proof of being below the poverty line. Nowadays, the Antyodaya/Priority Household Ration Card mostly serves this purpose.",
+      "kyun_zaroori_hai_hinglish": "PM Awas Yojana jaisi housing schemes mein yeh dikhana zaroori hai ki parivaar gareebi rekha ke neeche aata hai.",
+      "kyun_zaroori_hai_en": "Required in housing schemes like PM Awas Yojana to show the family falls below the poverty line.",
+      "fees_hinglish": "Free ya nominal",
+      "fees_en": "Free or a nominal fee",
+      "tips_hinglish": [
+        "Agar BPL card available na ho, Antyodaya Ration Card ko alternative proof ki tarah use kar sakte hain — Block office mein confirm karein"
+      ],
+      "tips_en": [
+        "If a BPL card isn't available, the Antyodaya Ration Card can be used as an alternative proof — confirm this at the Block office"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Block Development Office",
+        "Gram Panchayat / Gram Pradhan ke through",
+        "SDM office"
+      ],
+      "kahan_banta_hai_en": [
+        "Block Development Office",
+        "Through the Gram Panchayat / Gram Pradhan",
+        "SDM office"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Aadhaar card (pure parivaar ka)",
+        "Ration card (agar ho)",
+        "Income/aamdani ka self-declaration"
+      ],
+      "zaroori_dastavez_en": [
+        "Aadhaar card (for the whole family)",
+        "Ration card (if any)",
+        "Self-declaration of income"
+      ],
+      "process_steps_hinglish": [
+        "Block office jaake BPL/Antyodaya Ration Card ke liye application dein",
+        "Gram Pradhan se sifarish/verification karwayein",
+        "SECC (Socio Economic Caste Census) data se match hone par approval milta hai",
+        "Agar BPL card purane mode mein nahi ban raha, Antyodaya/Priority Household Ration Card banwayein — yeh equivalent kaam karta hai"
+      ],
+      "process_steps_en": [
+        "Apply for a BPL/Antyodaya Ration Card at the Block office",
+        "Get a recommendation/verification from the Gram Pradhan",
+        "Approval is granted once it matches SECC (Socio Economic Caste Census) data",
+        "If a BPL card can't be issued the old way, get an Antyodaya/Priority Household Ration Card instead — it serves the same purpose"
+      ],
+      "samay_lagta_hai_hinglish": "15-30 din",
+      "samay_lagta_hai_en": "15-30 days"
+    },
+    {
+      "id": "photo",
+      "name_hi": "पासपोर्ट साइज़ फ़ोटो",
+      "name_en": "Passport Size Photograph",
+      "kya_hai_hi": "मानक आकार (ज़्यादातर 2x2 इंच) की हालिया फ़ोटो, जो लगभग सभी सरकारी फॉर्मों में लगती है।",
+      "kyun_zaroori_hai_hi": "हर पंजीकरण और प्रमाण-पत्र आवेदन में पहचान की पुष्टि के लिए फ़ोटो ज़रूरी होती है।",
+      "kahan_banta_hai": [
+        "कोई भी नज़दीकी फ़ोटो स्टूडियो",
+        "सीएससी (जन सेवा केंद्र) में भी फ़ोटो खींची जाती है"
+      ],
+      "zaroori_dastavez": [
+        "कुछ नहीं — सीधे स्टूडियो जाकर फ़ोटो खिंचवा सकते हैं"
+      ],
+      "process_steps": [
+        "नज़दीकी फ़ोटो स्टूडियो या सीएससी जाएँ",
+        "4-6 प्रतियाँ एक साथ बनवा लें ताकि बार-बार न जाना पड़े"
+      ],
+      "samay_lagta_hai": "उसी दिन",
+      "fees_hi": "4-6 प्रतियों के लिए ₹20-50",
+      "online_portal": null,
+      "tips_hi": [
+        "एक साथ 6-8 प्रतियाँ बनवा लें, कई योजनाओं में लगती हैं"
+      ],
+      "llm_instruction_hi": "Photo ke liye boliye: 'Nazdeeki photo studio ya CSC jaake passport size photo khinchwa lijiye, ek saath 6-8 copies bana lijiye taaki baar baar na jaana pade.'",
+      "name_hinglish": "Passport Size Photo",
+      "kya_hai_hinglish": "Standard size (zyadatar 2x2 inch) ki recent photo, jo zyadatar sabhi sarkari forms mein lagti hai.",
+      "kya_hai_en": "A standard-size (usually 2x2 inch) recent photo required on almost all government forms.",
+      "kyun_zaroori_hai_hinglish": "Har registration aur certificate application mein identity confirm karne ke liye photo zaroori hoti hai.",
+      "kyun_zaroori_hai_en": "A photo is required in every registration and certificate application to confirm identity.",
+      "fees_hinglish": "Rs 20-50 for 4-6 copies",
+      "fees_en": "Rs 20-50 for 4-6 copies",
+      "tips_hinglish": [
+        "Ek saath 6-8 copies banwa lein, kai schemes mein lagti hain"
+      ],
+      "tips_en": [
+        "Get 6-8 copies made at once — several schemes need them"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Koi bhi nazdeeki photo studio",
+        "CSC (Jan Seva Kendra) mein bhi photo khinchi jaati hai"
+      ],
+      "kahan_banta_hai_en": [
+        "Any nearby photo studio",
+        "Photos can also be taken at a CSC (Jan Seva Kendra)"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Kuch nahi — seedhe studio jaake photo khinchwa sakte hain"
+      ],
+      "zaroori_dastavez_en": [
+        "Nothing — you can simply walk into a studio and get your photo taken"
+      ],
+      "process_steps_hinglish": [
+        "Nazdeeki photo studio ya CSC jaayein",
+        "4-6 copies ek saath banwa lein taaki baar baar na jaana pade"
+      ],
+      "process_steps_en": [
+        "Go to a nearby photo studio or CSC",
+        "Get 4-6 copies made at once so you don't have to go again and again"
+      ],
+      "samay_lagta_hai_hinglish": "Same day",
+      "samay_lagta_hai_en": "Same day"
+    },
+    {
+      "id": "nominee_id",
+      "name_hi": "नॉमिनी का पहचान प्रमाण",
+      "name_en": "Nominee ID Proof",
+      "kya_hai_hi": "वह परिवार सदस्य जिसे श्रमिक की मृत्यु हो जाने पर सहायता राशि मिलेगी — उनका आधार या वोटर आईडी।",
+      "kyun_zaroori_hai_hi": "दुर्घटना/मृत्यु सहायता योजना का पैसा सीधे नॉमिनी के खाते में जाता है, इसलिए उनका पहचान प्रमाण चाहिए।",
+      "kahan_banta_hai": [
+        "नॉमिनी का अपना आधार/वोटर आईडी — श्रमिक कार्ड पंजीकरण के समय ही नॉमिनी का विवरण दर्ज कराना होता है"
+      ],
+      "zaroori_dastavez": [
+        "नॉमिनी का आधार कार्ड",
+        "नॉमिनी के बैंक खाते का विवरण"
+      ],
+      "process_steps": [
+        "श्रमिक कार्ड बनवाते समय ही नॉमिनी का नाम और पहचान विवरण फॉर्म में भरें",
+        "अगर पहले से पंजीकृत नहीं है, श्रम कार्यालय जाकर सुधार/अपडेट करा सकते हैं"
+      ],
+      "samay_lagta_hai": "श्रमिक कार्ड अपडेट के साथ 7-15 दिन",
+      "fees_hi": "निःशुल्क या मामूली सुधार शुल्क",
+      "online_portal": "upbocw.in",
+      "tips_hi": [
+        "श्रमिक कार्ड बनवाते समय ही नॉमिनी का विवरण सही से भर दें — बाद में अपडेट करना परेशानी भरा हो सकता है"
+      ],
+      "llm_instruction_hi": "Nominee ID ke liye boliye: 'Apne Labour Card mein nominee (jaise patni ya bada beta/beti) ka naam aur Aadhaar number register hona chahiye. Agar nahi hai, Labour Office jaake correction karwa lijiye.'",
+      "name_hinglish": "Nominee ka ID Proof",
+      "kya_hai_hinglish": "Woh parivaar sadasya jisko worker ki mrityu ho jaane par sahayata ka paisa milega — unka Aadhaar ya Voter ID.",
+      "kya_hai_en": "The ID (Aadhaar or Voter ID) of the family member who will receive assistance money if the worker dies.",
+      "kyun_zaroori_hai_hinglish": "Accident/death sahayata yojana ka paisa seedhe nominee ke account mein jaata hai, isliye unka ID proof chahiye.",
+      "kyun_zaroori_hai_en": "Accident/death assistance money goes directly into the nominee's account, so their ID proof is required.",
+      "fees_hinglish": "Free ya nominal correction fee",
+      "fees_en": "Free or a nominal correction fee",
+      "tips_hinglish": [
+        "Nominee details Labour Card banwate waqt hi sahi se bhar dein — baad mein update karna jhanjhat bhara ho sakta hai"
+      ],
+      "tips_en": [
+        "Fill in the nominee details correctly when the Labour Card is made — updating it later can be a hassle"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Nominee ka apna Aadhaar/Voter ID — Labour Card registration ke time hi nominee details register karwani hoti hain"
+      ],
+      "kahan_banta_hai_en": [
+        "The nominee's own Aadhaar/Voter ID — nominee details must be registered at the time of Labour Card registration itself"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Nominee ka Aadhaar card",
+        "Nominee ka bank account details"
+      ],
+      "zaroori_dastavez_en": [
+        "Nominee's Aadhaar card",
+        "Nominee's bank account details"
+      ],
+      "process_steps_hinglish": [
+        "Labour Card banwate waqt hi nominee ka naam aur ID details form mein bharein",
+        "Agar pehle se register nahi hai, Labour Office jaake correction/update karwa sakte hain"
+      ],
+      "process_steps_en": [
+        "Fill in the nominee's name and ID details in the form when getting the Labour Card made",
+        "If not already registered, you can get it corrected/updated at the Labour Office"
+      ],
+      "samay_lagta_hai_hinglish": "Labour Card update ke saath 7-15 din",
+      "samay_lagta_hai_en": "7-15 days along with the Labour Card update"
+    },
+    {
+      "id": "daughter_birth_certificate",
+      "name_hi": "बेटी का जन्म प्रमाण-पत्र",
+      "name_en": "Daughter's Birth Certificate",
+      "kya_hai_hi": "बेटी के जन्म का आधिकारिक पंजीकरण दस्तावेज़ — यह वही प्रक्रिया है जो जन्म प्रमाण-पत्र के लिए होती है।",
+      "kyun_zaroori_hai_hi": "कन्या विवाह सहायता योजना में यह प्रमाणित करने के लिए चाहिए कि शादी के समय बेटी की उम्र 18 साल से ज़्यादा है।",
+      "kahan_banta_hai": [
+        "अगर अस्पताल में जन्म हुआ हो: अस्पताल के रिकॉर्ड से",
+        "अगर घर में जन्म हुआ हो: ग्राम प्रधान के माध्यम से",
+        "ऑनलाइन: edistrict.up.gov.in"
+      ],
+      "zaroori_dastavez": [
+        "अस्पताल का जन्म रिकॉर्ड, या गवाहों का बयान",
+        "माता-पिता का आधार कार्ड"
+      ],
+      "process_steps": [
+        "edistrict.up.gov.in पर 'ई-साथी' से आवेदन करें, या सीएससी जाएँ",
+        "बेटी के विवरण के साथ जन्म पंजीकरण फॉर्म भरें",
+        "सत्यापन के बाद प्रमाण-पत्र डाउनलोड हो जाता है"
+      ],
+      "samay_lagta_hai": "7-15 दिन",
+      "fees_hi": "21 दिन के अंदर निःशुल्क, देरी से करने पर विलंब शुल्क",
+      "online_portal": "edistrict.up.gov.in",
+      "tips_hi": [
+        "अगर बचपन में ही बेटी का प्रमाण-पत्र नहीं बना तो स्कूल के रिकॉर्ड या आधार से भी उम्र का प्रमाण मिल सकता है"
+      ],
+      "llm_instruction_hi": "Beti ke janam praman-patra ke liye boliye: 'edistrict.up.gov.in par ya CSC jaake beti ka birth certificate nikalwa lijiye. Isse beti ki umar pramanit ho jaayegi shaadi sahayata yojana ke liye.'",
+      "name_hinglish": "Beti ka Janam Praman-Patra",
+      "kya_hai_hinglish": "Beti ke janam ka official registration document — yahi process hai jo birth_certificate ke liye hai.",
+      "kya_hai_en": "The official birth-registration document for a daughter — the same process as for any birth certificate.",
+      "kyun_zaroori_hai_hinglish": "Kanya Vivah Sahayata Yojana mein yeh pramanit karne ke liye chahiye ki beti ki umar shaadi ke waqt 18 saal se zyada hai.",
+      "kyun_zaroori_hai_en": "Required in the Daughter Marriage Assistance Scheme to prove the daughter was over 18 at the time of marriage.",
+      "fees_hinglish": "21 din ke andar free, der se karne par late fee",
+      "fees_en": "Free within 21 days, a late fee applies after that",
+      "tips_hinglish": [
+        "Agar beti bachpan mein hi certificate nahi bana to school records ya Aadhaar se bhi umar praman mil sakta hai"
+      ],
+      "tips_en": [
+        "If the certificate wasn't made in childhood, school records or Aadhaar can also serve as age proof"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Agar hospital mein janam hua ho: hospital record se",
+        "Agar ghar mein janam hua ho: Gram Pradhan ke through",
+        "Online: edistrict.up.gov.in"
+      ],
+      "kahan_banta_hai_en": [
+        "If born in a hospital: from the hospital record",
+        "If born at home: through the Gram Pradhan",
+        "Online: edistrict.up.gov.in"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Hospital ka birth record, YA gawahon ka bayan",
+        "Maata-Pita ka Aadhaar card"
+      ],
+      "zaroori_dastavez_en": [
+        "Hospital birth record, OR a statement from witnesses",
+        "Parents' Aadhaar card"
+      ],
+      "process_steps_hinglish": [
+        "edistrict.up.gov.in par 'e-Sathi' se apply karein, YA CSC jaayein",
+        "Birth Registration form bharein beti ki details ke saath",
+        "Verification ke baad certificate download ho jaata hai"
+      ],
+      "process_steps_en": [
+        "Apply via 'e-Sathi' on edistrict.up.gov.in, or go to a CSC",
+        "Fill in the birth registration form with the daughter's details",
+        "The certificate becomes available to download after verification"
+      ],
+      "samay_lagta_hai_hinglish": "7-15 din",
+      "samay_lagta_hai_en": "7-15 days"
+    },
+    {
+      "id": "marriage_invitation",
+      "name_hi": "शादी का निमंत्रण पत्र",
+      "name_en": "Marriage Invitation Card",
+      "kya_hai_hi": "शादी की तारीख़ और दोनों परिवारों के नाम वाला छपा हुआ कार्ड, जो शादी होने या होने वाली होने का प्रमाण देता है।",
+      "kyun_zaroori_hai_hi": "कन्या विवाह सहायता योजना में आवेदन शादी से 3 महीने पहले या 1 महीने बाद तक करना होता है — इसके लिए शादी की तारीख़ का प्रमाण चाहिए।",
+      "kahan_banta_hai": [
+        "किसी भी स्थानीय प्रिंटर/प्रेस से बनवाया जा सकता है",
+        "अगर कार्ड नहीं है, ग्राम प्रधान/पंचायत से शादी की तारीख़ का स्व-घोषणा शपथ-पत्र भी चल सकता है — श्रम कार्यालय में पुष्टि कर लें"
+      ],
+      "zaroori_dastavez": [
+        "शादी की तारीख़, दोनों परिवारों के नाम"
+      ],
+      "process_steps": [
+        "अगर कार्ड छपवाया जा रहा है, उसमें शादी की तारीख़ और दोनों परिवारों के नाम ज़रूर हों",
+        "अगर कार्ड नहीं बनवाया, ग्राम प्रधान से एक लिखित प्रमाण-पत्र ले लें जिसमें शादी की तारीख़ हो"
+      ],
+      "samay_lagta_hai": "1-2 दिन (छपाई में) या तुरंत (प्रधान से प्रमाण-पत्र)",
+      "fees_hi": "छपाई लागत — मात्रा के अनुसार ₹500-2000। प्रमाण-पत्र निःशुल्क।",
+      "online_portal": null,
+      "tips_hi": [
+        "ज़िला श्रम कार्यालय जाने से पहले पुष्टि कर लें कि उन्हें निमंत्रण कार्ड चाहिए या प्रधान का प्रमाण-पत्र भी चलेगा"
+      ],
+      "llm_instruction_hi": "Shaadi ke invitation ke liye boliye: 'Apni beti ki shaadi ka card ya invitation rakh lijiye jisme shaadi ki tareekh likhi ho. Agar card nahi hai, Gram Pradhan se ek praman-patra bhi bana sakte hain shaadi ki tareekh ka.'",
+      "name_hinglish": "Shaadi ka Invitation Card",
+      "kya_hai_hinglish": "Shaadi ki tareekh aur dono parivaron ke naam wala printed card, jo shaadi hone ya hone wali hone ka praman deta hai.",
+      "kya_hai_en": "A printed card with the wedding date and both families' names, serving as proof the marriage has happened or is about to happen.",
+      "kyun_zaroori_hai_hinglish": "Kanya Vivah Sahayata Yojana mein application 3 mahine pehle ya 1 mahine baad karni hoti hai — iske liye shaadi ki tareekh ka praman chahiye.",
+      "kyun_zaroori_hai_en": "Applications for the Daughter Marriage Assistance Scheme must be made 3 months before or up to 1 month after the wedding — this requires proof of the wedding date.",
+      "fees_hinglish": "Printing cost — Rs 500-2000 depending on quantity. Praman-patra free.",
+      "fees_en": "Printing cost — Rs 500-2000 depending on quantity. The certificate is free.",
+      "tips_hinglish": [
+        "District Labour Office jaane se pehle confirm kar lein ki unhe invitation card chahiye ya Pradhan ka praman-patra bhi chalega"
+      ],
+      "tips_en": [
+        "Before going to the District Labour Office, confirm whether they need the invitation card or whether the Pradhan's certificate will also work"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Koi bhi local printer/press se banwaya ja sakta hai",
+        "Agar card nahi hai, Gram Pradhan/Panchayat se shaadi ki tareekh ka self-declaration affidavit bhi chal sakta hai — Labour Office mein confirm kar lein"
+      ],
+      "kahan_banta_hai_en": [
+        "It can be printed by any local printing press",
+        "If there's no card, a self-declaration affidavit of the wedding date from the Gram Pradhan/Panchayat may also work — confirm this at the Labour Office"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Shaadi ki tareekh, dono parivaron ke naam"
+      ],
+      "zaroori_dastavez_en": [
+        "Wedding date, both families' names"
+      ],
+      "process_steps_hinglish": [
+        "Agar card chapwaya ja raha hai, usme shaadi ki tareekh aur dono parivaron ke naam zaroor hon",
+        "Agar card nahi banwaya, Gram Pradhan se ek likhit praman-patra le lein jisme shaadi ki tareekh ho"
+      ],
+      "process_steps_en": [
+        "If a card is being printed, make sure it carries the wedding date and both families' names",
+        "If no card was made, get a written certificate stating the wedding date from the Gram Pradhan"
+      ],
+      "samay_lagta_hai_hinglish": "1-2 din (printing) ya turant (Pradhan se praman-patra)",
+      "samay_lagta_hai_en": "1-2 days (for printing) or immediate (certificate from the Pradhan)"
+    },
+    {
+      "id": "college_admission_letter",
+      "name_hi": "कॉलेज प्रवेश पत्र",
+      "name_en": "College/University Admission Letter",
+      "kya_hai_hi": "कॉलेज/विश्वविद्यालय द्वारा दाखिले के समय दिया गया आधिकारिक पत्र जो नामांकन प्रमाणित करता है।",
+      "kyun_zaroori_hai_hi": "संत रविदास शिक्षा सहायता योजना (उच्च शिक्षा) के लिए यह प्रमाणित करता है कि बच्चा कॉलेज में पढ़ रहा है।",
+      "kahan_banta_hai": [
+        "कॉलेज/विश्वविद्यालय का रजिस्ट्रार/प्रवेश कार्यालय"
+      ],
+      "zaroori_dastavez": [
+        "दाखिले की रसीद/पुष्टि",
+        "छात्र आईडी"
+      ],
+      "process_steps": [
+        "अगर प्रवेश पत्र खो गया है, रजिस्ट्रार कार्यालय में डुप्लिकेट प्रति के लिए आवेदन दें",
+        "कॉलेज के फ़ीस कार्यालय से हस्ताक्षर/मुहर करा लें"
+      ],
+      "samay_lagta_hai": "3-7 दिन (डुप्लिकेट के लिए)",
+      "fees_hi": "ज़्यादातर निःशुल्क, डुप्लिकेट के लिए मामूली शुल्क",
+      "online_portal": null,
+      "tips_hi": [
+        "प्रवेश पत्र की फ़ोटोकॉपी तुरंत बनवा कर रख लें — मूल बार-बार नहीं माँगी जाती"
+      ],
+      "llm_instruction_hi": "College admission letter ke liye boliye: 'Apne bacche ke college ke Registrar/Admission office se admission letter ki copy le lijiye. Agar kho gaya hai, wahi se duplicate mil jaayega.'",
+      "name_hinglish": "College Admission Letter",
+      "kya_hai_hinglish": "College/University dwara admission ke waqt diya gaya official letter jo naamankan ko pramanit karta hai.",
+      "kya_hai_en": "An official letter given by the college/university at the time of admission, certifying enrollment.",
+      "kyun_zaroori_hai_hinglish": "Sant Ravidas Shiksha Sahayata Yojana (higher education) ke liye yeh pramanit karta hai ki bacha college mein padh raha hai.",
+      "kyun_zaroori_hai_en": "Required for the Sant Ravidas Education Assistance Scheme (higher education) to prove the child is studying at college.",
+      "fees_hinglish": "Zyadatar free, duplicate ke liye nominal fee",
+      "fees_en": "Mostly free, a nominal fee for a duplicate",
+      "tips_hinglish": [
+        "Admission letter ki photocopy turant karwa kar rakh lein — original baar baar nahi maangi jaati"
+      ],
+      "tips_en": [
+        "Get a photocopy of the admission letter made right away — the original isn't asked for repeatedly"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "College/University ka Registrar/Admission office"
+      ],
+      "kahan_banta_hai_en": [
+        "The college/university's Registrar/Admission office"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Admission ki receipt/confirmation",
+        "Student ID"
+      ],
+      "zaroori_dastavez_en": [
+        "Admission receipt/confirmation",
+        "Student ID"
+      ],
+      "process_steps_hinglish": [
+        "Agar admission letter kho gaya hai, Registrar office mein duplicate copy ke liye application dein",
+        "College fee office se stamp/sign karwa lein"
+      ],
+      "process_steps_en": [
+        "If the admission letter is lost, apply for a duplicate copy at the Registrar office",
+        "Get it signed/stamped by the college fee office"
+      ],
+      "samay_lagta_hai_hinglish": "3-7 din (duplicate ke liye)",
+      "samay_lagta_hai_en": "3-7 days (for a duplicate)"
+    },
+    {
+      "id": "fee_receipt",
+      "name_hi": "फ़ीस रसीद",
+      "name_en": "College Fee Receipt",
+      "kya_hai_hi": "कॉलेज/संस्थान द्वारा फ़ीस जमा करने पर दी जाने वाली आधिकारिक रसीद।",
+      "kyun_zaroori_hai_hi": "शिक्षा सहायता योजना में यह प्रमाणित करता है कि बच्चा अभी भी कॉलेज में पढ़ रहा है और फ़ीस जमा हो रही है।",
+      "kahan_banta_hai": [
+        "कॉलेज/संस्थान का लेखा/फ़ीस कार्यालय"
+      ],
+      "zaroori_dastavez": [
+        "छात्र आईडी, दाखिला संख्या"
+      ],
+      "process_steps": [
+        "फ़ीस जमा करते समय रसीद ज़रूर लें और सँभाल कर रखें",
+        "अगर खो गई है, लेखा कार्यालय से डुप्लिकेट प्रति माँगें"
+      ],
+      "samay_lagta_hai": "तुरंत (फ़ीस जमा करते समय), डुप्लिकेट के लिए 2-5 दिन",
+      "fees_hi": "निःशुल्क",
+      "online_portal": null,
+      "tips_hi": [
+        "हर सेमेस्टर/साल की फ़ीस रसीद अलग से सँभाल कर रखें"
+      ],
+      "llm_instruction_hi": "Fee receipt ke liye boliye: 'Jab bhi college fee jama karein, receipt zaroor lein aur sambhal kar rakhein. Yeh scheme application mein kaam aayegi.'",
+      "name_hinglish": "Fee Receipt",
+      "kya_hai_hinglish": "College/Institute dwara fee jama karne par di jaane wali official receipt.",
+      "kya_hai_en": "The official receipt given by the college/institute when fees are paid.",
+      "kyun_zaroori_hai_hinglish": "Shiksha sahayata yojana mein yeh pramanit karta hai ki bacha abhi bhi college mein padh raha hai aur fee jama ho rahi hai.",
+      "kyun_zaroori_hai_en": "Confirms, for education assistance schemes, that the child is still studying at college and fees are being paid.",
+      "fees_hinglish": "Free",
+      "fees_en": "Free",
+      "tips_hinglish": [
+        "Har semester/saal ki fee receipt alag se sambhal kar rakhein"
+      ],
+      "tips_en": [
+        "Keep each semester's/year's fee receipt stored separately"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "College/Institute ka Accounts/Fee office"
+      ],
+      "kahan_banta_hai_en": [
+        "The college/institute's Accounts/Fee office"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Student ID, admission number"
+      ],
+      "zaroori_dastavez_en": [
+        "Student ID, admission number"
+      ],
+      "process_steps_hinglish": [
+        "Fee jama karte waqt receipt zaroor lein aur sambhal kar rakhein",
+        "Agar kho gayi hai, Accounts office se duplicate copy mangiye"
+      ],
+      "process_steps_en": [
+        "Always take the receipt when paying fees and keep it safe",
+        "If lost, ask the Accounts office for a duplicate copy"
+      ],
+      "samay_lagta_hai_hinglish": "Turant (fee jama karte waqt), duplicate ke liye 2-5 din",
+      "samay_lagta_hai_en": "Immediate (at the time of paying fees), 2-5 days for a duplicate"
+    },
+    {
+      "id": "marksheet",
+      "name_hi": "मार्कशीट",
+      "name_en": "Marksheet",
+      "kya_hai_hi": "स्कूल/बोर्ड (यूपी बोर्ड, सीबीएसई, आईसीएसई) द्वारा जारी परीक्षा परिणाम वाली आधिकारिक मार्कशीट।",
+      "kyun_zaroori_hai_hi": "मेधावी छात्र छात्रवृत्ति के लिए यह प्रमाणित करता है कि बच्चे ने 70% या उससे ज़्यादा अंक प्राप्त किए हैं।",
+      "kahan_banta_hai": [
+        "वह स्कूल/कॉलेज जहाँ से परीक्षा दी थी",
+        "ऑनलाइन: डिजिलॉकर ऐप (digilocker.gov.in) से भी डाउनलोड कर सकते हैं"
+      ],
+      "zaroori_dastavez": [
+        "रोल नंबर, परीक्षा का वर्ष"
+      ],
+      "process_steps": [
+        "digilocker.gov.in या डिजिलॉकर ऐप पर आधार से लॉगिन करें",
+        "'एजुकेशन' श्रेणी में अपना बोर्ड/विश्वविद्यालय ढूँढें और मार्कशीट डाउनलोड करें",
+        "अगर डिजिलॉकर में न मिले, स्कूल/कॉलेज से डुप्लिकेट के लिए आवेदन दें"
+      ],
+      "samay_lagta_hai": "डिजिलॉकर से तुरंत, स्कूल से 3-7 दिन",
+      "fees_hi": "डिजिलॉकर निःशुल्क, स्कूल डुप्लिकेट के लिए मामूली शुल्क",
+      "online_portal": "digilocker.gov.in",
+      "tips_hi": [
+        "पहले डिजिलॉकर ऐप आज़माएँ — बिना कहीं गए बहुत जल्दी मिल जाती है"
+      ],
+      "llm_instruction_hi": "Marksheet ke liye boliye: 'DigiLocker app (digilocker.gov.in) try kijiye — Aadhaar se login karke apni marksheet turant download ho jaayegi. Nahi mile to school/college se duplicate le lijiye.'",
+      "name_hinglish": "Marksheet",
+      "kya_hai_hinglish": "School/Board (UP Board, CBSE, ICSE) dwara jaari pariksha ke result wali official marksheet.",
+      "kya_hai_en": "The official marksheet of exam results issued by the school/board (UP Board, CBSE, ICSE).",
+      "kyun_zaroori_hai_hinglish": "Meritorious Student Scholarship ke liye yeh pramanit karta hai ki bacche ne 70% ya usse zyada marks laaye hain.",
+      "kyun_zaroori_hai_en": "Required for the Meritorious Student Scholarship to prove the child scored 70% or more.",
+      "fees_hinglish": "DigiLocker free, school duplicate ke liye nominal fee",
+      "fees_en": "DigiLocker is free, a nominal fee for a school duplicate",
+      "tips_hinglish": [
+        "DigiLocker app try karein pehle — bahut tezi se mil jaati hai bina kahin jaaye"
+      ],
+      "tips_en": [
+        "Try the DigiLocker app first — it's very quick without having to go anywhere"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "School/College jahan se pariksha di thi",
+        "Online: DigiLocker app (digilocker.gov.in) se bhi download kar sakte hain"
+      ],
+      "kahan_banta_hai_en": [
+        "The school/college where the exam was taken",
+        "Online: can also be downloaded from the DigiLocker app (digilocker.gov.in)"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Roll number, pariksha ka saal"
+      ],
+      "zaroori_dastavez_en": [
+        "Roll number, year of examination"
+      ],
+      "process_steps_hinglish": [
+        "digilocker.gov.in ya DigiLocker app par Aadhaar se login karein",
+        "'Education' category mein apna Board/University dhundein aur marksheet download karein",
+        "Agar DigiLocker mein nahi mile, school/college se duplicate ke liye application dein"
+      ],
+      "process_steps_en": [
+        "Log in with Aadhaar on digilocker.gov.in or the DigiLocker app",
+        "Find your Board/University under the 'Education' category and download the marksheet",
+        "If not found on DigiLocker, apply for a duplicate at the school/college"
+      ],
+      "samay_lagta_hai_hinglish": "DigiLocker se turant, school se 3-7 din",
+      "samay_lagta_hai_en": "Instant via DigiLocker, 3-7 days from the school"
+    },
+    {
+      "id": "admission_letter",
+      "name_hi": "आईटीआई/डिप्लोमा प्रवेश पत्र",
+      "name_en": "ITI/Diploma Admission Letter",
+      "kya_hai_hi": "आईटीआई या डिप्लोमा संस्थान द्वारा दाखिले के समय दिया गया आधिकारिक पत्र।",
+      "kyun_zaroori_hai_hi": "मेधावी छात्र छात्रवृत्ति (आईटीआई/डिप्लोमा) के लिए यह प्रमाणित करता है कि बच्चा व्यावसायिक पाठ्यक्रम में नामांकित है।",
+      "kahan_banta_hai": [
+        "आईटीआई/पॉलिटेक्निक/डिप्लोमा संस्थान का प्रवेश कार्यालय"
+      ],
+      "zaroori_dastavez": [
+        "दाखिले की रसीद, छात्र आईडी"
+      ],
+      "process_steps": [
+        "संस्थान के प्रवेश/रजिस्ट्रार कार्यालय से पत्र लें",
+        "अगर खो गया है, डुप्लिकेट के लिए आवेदन दें"
+      ],
+      "samay_lagta_hai": "3-7 दिन (डुप्लिकेट के लिए)",
+      "fees_hi": "निःशुल्क या मामूली शुल्क",
+      "online_portal": null,
+      "tips_hi": [
+        "दाखिले के तुरंत बाद ही फ़ोटोकॉपी बनवाकर रख लें"
+      ],
+      "llm_instruction_hi": "ITI/Diploma admission letter ke liye boliye: 'Apne ITI ya Diploma institute ke Admission office se letter le lijiye, aur photocopy bhi saath mein rakh lijiye.'",
+      "name_hinglish": "ITI/Diploma Admission Letter",
+      "kya_hai_hinglish": "ITI ya Diploma institute dwara admission ke waqt diya gaya official letter.",
+      "kya_hai_en": "An official letter given by an ITI or Diploma institute at the time of admission.",
+      "kyun_zaroori_hai_hinglish": "Meritorious Student Scholarship (ITI/Diploma) ke liye yeh pramanit karta hai ki bacha vocational course mein naamankit hai.",
+      "kyun_zaroori_hai_en": "Required for the Meritorious Student Scholarship (ITI/Diploma) to prove the child is enrolled in a vocational course.",
+      "fees_hinglish": "Free ya nominal",
+      "fees_en": "Free or a nominal fee",
+      "tips_hinglish": [
+        "Admission ke turant baad hi photocopy karwa ke rakh lein"
+      ],
+      "tips_en": [
+        "Get a photocopy made right after admission and keep it safe"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "ITI/Polytechnic/Diploma Institute ka Admission office"
+      ],
+      "kahan_banta_hai_en": [
+        "The ITI/Polytechnic/Diploma institute's Admission office"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Admission receipt, student ID"
+      ],
+      "zaroori_dastavez_en": [
+        "Admission receipt, student ID"
+      ],
+      "process_steps_hinglish": [
+        "Institute ke Admission/Registrar office se letter lein",
+        "Agar kho gaya hai, duplicate ke liye application dein"
+      ],
+      "process_steps_en": [
+        "Get the letter from the institute's Admission/Registrar office",
+        "If lost, apply for a duplicate"
+      ],
+      "samay_lagta_hai_hinglish": "3-7 din (duplicate ke liye)",
+      "samay_lagta_hai_en": "3-7 days (for a duplicate)"
+    },
+    {
+      "id": "ex_serviceman_certificate",
+      "name_hi": "पूर्व सैनिक प्रमाण-पत्र",
+      "name_en": "Ex-Serviceman Certificate",
+      "kya_hai_hi": "ज़िला सैनिक कल्याण बोर्ड द्वारा जारी प्रमाण जो प्रमाणित करता है कि व्यक्ति पहले भारतीय सेना/नौसेना/वायुसेना में सेवा दे चुका है।",
+      "kyun_zaroori_hai_hi": "सैनिक कल्याण योजना का लाभ लेने के लिए यह प्रमाण दिखाना ज़रूरी है।",
+      "kahan_banta_hai": [
+        "ज़िला सैनिक कल्याण कार्यालय"
+      ],
+      "zaroori_dastavez": [
+        "डिस्चार्ज बुक / डिस्चार्ज प्रमाण-पत्र (सेवानिवृत्ति पर सेना से मिलता है)",
+        "आधार कार्ड",
+        "सेवा रिकॉर्ड"
+      ],
+      "process_steps": [
+        "अपनी डिस्चार्ज बुक के साथ ज़िला सैनिक कल्याण कार्यालय जाएँ",
+        "सत्यापन फॉर्म भरें",
+        "प्रमाण-पत्र 7-15 दिन में बन जाता है"
+      ],
+      "samay_lagta_hai": "7-15 दिन",
+      "fees_hi": "निःशुल्क",
+      "online_portal": null,
+      "tips_hi": [
+        "डिस्चार्ज बुक सँभाल कर रखें — यह सबसे ज़रूरी प्रमाण है"
+      ],
+      "llm_instruction_hi": "Purv Sainik praman-patra ke liye boliye: 'Apna Discharge Book lekar Zila Sainik Kalyan Karyalay jaayein. Wahan se 7-15 din mein praman-patra ban jaayega.'",
+      "name_hinglish": "Purv Sainik Praman-Patra",
+      "kya_hai_hinglish": "Zila Sainik Welfare Board dwara jaari praman jo pramanit karta hai ki vyakti pehle Indian Army/Navy/Air Force mein sewa de chuka hai.",
+      "kya_hai_en": "A certificate issued by the District Soldier Welfare Board certifying that a person has previously served in the Indian Army/Navy/Air Force.",
+      "kyun_zaroori_hai_hinglish": "Sainik Kalyan Yojana ka laabh lene ke liye yeh praman dikhana zaroori hai.",
+      "kyun_zaroori_hai_en": "This certificate must be shown to claim the Ex-Serviceman Welfare Scheme.",
+      "fees_hinglish": "Free",
+      "fees_en": "Free",
+      "tips_hinglish": [
+        "Discharge Book sambhal kar rakhein — yeh sabse zaroori proof hai"
+      ],
+      "tips_en": [
+        "Keep the discharge book safe — it's the most important proof"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Zila Sainik Kalyan Karyalay (District Soldier Welfare Office)"
+      ],
+      "kahan_banta_hai_en": [
+        "District Soldier Welfare Office"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Discharge Book / Discharge Certificate (Army se milta hai retire hone par)",
+        "Aadhaar card",
+        "Service record"
+      ],
+      "zaroori_dastavez_en": [
+        "Discharge Book / Discharge Certificate (given by the Army on retirement)",
+        "Aadhaar card",
+        "Service record"
+      ],
+      "process_steps_hinglish": [
+        "Zila Sainik Kalyan Karyalay jaayein apne discharge book ke saath",
+        "Verification form bharein",
+        "Praman-patra 7-15 din mein ban jaata hai"
+      ],
+      "process_steps_en": [
+        "Go to the District Soldier Welfare Office with your discharge book",
+        "Fill in the verification form",
+        "The certificate is issued within 7-15 days"
+      ],
+      "samay_lagta_hai_hinglish": "7-15 din",
+      "samay_lagta_hai_en": "7-15 days"
+    },
+    {
+      "id": "medical_prescription",
+      "name_hi": "डॉक्टर का पर्चा",
+      "name_en": "Medical Prescription",
+      "kya_hai_hi": "डॉक्टर द्वारा दिया गया मूल पर्चा जिसमें बीमारी और दवा लिखी होती है।",
+      "kyun_zaroori_hai_hi": "चिकित्सा सुविधा योजना के लिए यह प्रमाणित करता है कि इलाज हुआ है और किस बीमारी का।",
+      "kahan_banta_hai": [
+        "जिस भी डॉक्टर/अस्पताल से इलाज कराया हो"
+      ],
+      "zaroori_dastavez": [
+        "कुछ नहीं — डॉक्टर जाँच के समय ही देते हैं"
+      ],
+      "process_steps": [
+        "डॉक्टर से इलाज कराते समय पर्चा ज़रूर लें",
+        "मूल सँभाल कर रखें, फ़ोटोकॉपी भी बनवा लें"
+      ],
+      "samay_lagta_hai": "तुरंत (जाँच के समय)",
+      "fees_hi": "निःशुल्क (परामर्श शुल्क अलग होता है)",
+      "online_portal": null,
+      "tips_hi": [
+        "पर्चे की फ़ोटोकॉपी तुरंत बनवा लें — मूल खो जाने का जोखिम रहता है"
+      ],
+      "llm_instruction_hi": "Prescription ke liye boliye: 'Jab bhi doctor se ilaaj karwayein, original prescription sambhal kar rakhein aur photocopy bhi bana lein — yeh medical scheme ke liye chahiye hogi.'",
+      "name_hinglish": "Doctor ka Prescription",
+      "kya_hai_hinglish": "Doctor dwara diya gaya original prescription slip jisme bimari aur dawa likhi hoti hai.",
+      "kya_hai_en": "The original slip given by the doctor, stating the illness and the medicine prescribed.",
+      "kyun_zaroori_hai_hinglish": "Chikitsa Suvidha Yojana ke liye yeh pramanit karta hai ki ilaaj hua hai aur kis bimari ka.",
+      "kyun_zaroori_hai_en": "Required for the Medical Facility Scheme to prove treatment was taken and for which illness.",
+      "fees_hinglish": "Free (consultation fee alag hoti hai)",
+      "fees_en": "Free (consultation fee is separate)",
+      "tips_hinglish": [
+        "Prescription ki photocopy turant karwa lein — original kho jaane ka risk rehta hai"
+      ],
+      "tips_en": [
+        "Make a photocopy of the prescription right away — the original can get lost"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Jis bhi doctor/hospital se ilaaj karwaya ho"
+      ],
+      "kahan_banta_hai_en": [
+        "Whichever doctor/hospital provided the treatment"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "Kuch nahi — doctor checkup ke waqt hi deta hai"
+      ],
+      "zaroori_dastavez_en": [
+        "Nothing — the doctor gives it at the time of the check-up"
+      ],
+      "process_steps_hinglish": [
+        "Doctor se ilaaj karwate waqt prescription zaroor lein",
+        "Original sambhal kar rakhein, photocopy bhi bana lein"
+      ],
+      "process_steps_en": [
+        "Always take the prescription when consulting the doctor",
+        "Keep the original safe and also make a photocopy"
+      ],
+      "samay_lagta_hai_hinglish": "Turant (checkup ke waqt)",
+      "samay_lagta_hai_en": "Immediate (at the time of the check-up)"
+    },
+    {
+      "id": "age_proof",
+      "name_hi": "उम्र का प्रमाण",
+      "name_en": "Age Proof",
+      "kya_hai_hi": "कोई भी आधिकारिक दस्तावेज़ जो आपकी सही जन्म तारीख़/उम्र प्रमाणित करता हो। इसके लिए एक ही दस्तावेज़ काफ़ी है — आधार, जन्म प्रमाण-पत्र, 10वीं की मार्कशीट, या वोटर आईडी में से कोई भी।",
+      "kyun_zaroori_hai_hi": "पेंशन योजना (60 साल के बाद) जैसी उम्र-आधारित योजनाओं के लिए यह प्रमाणित करना ज़रूरी है कि आपकी उम्र सही है।",
+      "kahan_banta_hai": [
+        "आधार कार्ड (सबसे आसान — अगर पहले से बना है)",
+        "जन्म प्रमाण-पत्र (edistrict.up.gov.in या ग्राम पंचायत से)",
+        "10वीं कक्षा की मार्कशीट (स्कूल/बोर्ड से, या डिजिलॉकर से)",
+        "वोटर आईडी (बूथ लेवल ऑफ़िसर या नज़दीकी वोटर सुविधा केंद्र से)"
+      ],
+      "zaroori_dastavez": [
+        "इन चारों में से कोई भी एक दस्तावेज़ जो पहले से बना हो — अलग से कुछ बनवाना नहीं पड़ता"
+      ],
+      "process_steps": [
+        "पहले जाँच लें कि इन चारों में से कोई भी दस्तावेज़ (आधार, जन्म प्रमाण-पत्र, 10वीं की मार्कशीट, वोटर आईडी) पहले से मौजूद है",
+        "अगर हाँ, वही उम्र प्रमाण के रूप में जमा कर दें",
+        "अगर नहीं, सबसे आसान रास्ता आधार कार्ड बनवाना है (देखें 'आधार' गाइड)"
+      ],
+      "samay_lagta_hai": "अगर पहले से दस्तावेज़ है: तुरंत। नया बनवाना हो तो 60-90 दिन (आधार के लिए)",
+      "fees_hi": "निःशुल्क (अगर पहले से दस्तावेज़ है)",
+      "online_portal": null,
+      "tips_hi": [
+        "ज़्यादातर लोगों के पास पहले से आधार होता है — वही सबसे आसान उम्र प्रमाण है, अलग से कुछ बनवाने की ज़रूरत नहीं"
+      ],
+      "llm_instruction_hi": "Age proof ke liye boliye: 'Umar ka praman ke liye aapka Aadhaar card hi kaafi hai. Agar Aadhaar nahi hai, Birth Certificate, 10th marksheet ya Voter ID mein se koi bhi chalega.'",
+      "name_hinglish": "Umar ka Praman (Age Proof)",
+      "kya_hai_hinglish": "Koi bhi official document jo aapki sahi janam tareekh/umar pramanit karta ho. Iske liye ek hi document kaafi hai — Aadhaar, Birth Certificate, 10th marksheet, ya Voter ID mein se koi bhi.",
+      "kya_hai_en": "Any official document that proves your correct date of birth/age. A single one of these is enough — Aadhaar, Birth Certificate, 10th marksheet, or Voter ID.",
+      "kyun_zaroori_hai_hinglish": "Pension Yojana (60 saal ke baad) jaisi age-based schemes ke liye yeh pramanit karna zaroori hai ki aapki umar sahi hai.",
+      "kyun_zaroori_hai_en": "Required for age-based schemes like the Pension Scheme (after age 60) to prove your correct age.",
+      "fees_hinglish": "Free (agar pehle se document hai)",
+      "fees_en": "Free (if a document already exists)",
+      "tips_hinglish": [
+        "Zyadatar logon ke paas Aadhaar pehle se hota hai — wahi sabse aasaan age proof hai, alag se kuch banwane ki zaroorat nahi"
+      ],
+      "tips_en": [
+        "Most people already have Aadhaar — it's the easiest age proof, with no need to make anything separately"
+      ],
+      "kahan_banta_hai_hinglish": [
+        "Aadhaar card (sabse aasaan — agar pehle se bana hai)",
+        "Birth Certificate (edistrict.up.gov.in ya Gram Panchayat se)",
+        "10th class ki marksheet (school/board se, ya DigiLocker se)",
+        "Voter ID (Booth Level Officer ya nearest Voter facilitation centre se)"
+      ],
+      "kahan_banta_hai_en": [
+        "Aadhaar card (easiest — if already made)",
+        "Birth Certificate (from edistrict.up.gov.in or the Gram Panchayat)",
+        "10th class marksheet (from the school/board, or DigiLocker)",
+        "Voter ID (from the Booth Level Officer or the nearest voter facilitation centre)"
+      ],
+      "zaroori_dastavez_hinglish": [
+        "In charon mein se koi bhi ek document jo pehle se bana ho — alag se kuch banwana nahi padta"
+      ],
+      "zaroori_dastavez_en": [
+        "Any one of these four documents that already exists — nothing new needs to be made"
+      ],
+      "process_steps_hinglish": [
+        "Pehle check karein ki in charon mein se koi bhi document (Aadhaar, Birth Certificate, 10th marksheet, Voter ID) pehle se maujood hai",
+        "Agar haan, wahi age proof ke roop mein jama kar dein",
+        "Agar nahi, sabse aasaan raasta Aadhaar card banwana hai (dekhein 'aadhaar' guide)"
+      ],
+      "process_steps_en": [
+        "First check whether any of these four documents (Aadhaar, Birth Certificate, 10th marksheet, Voter ID) already exists",
+        "If yes, submit that same document as age proof",
+        "If not, the easiest route is to get an Aadhaar card made (see the 'Aadhaar' guide)"
+      ],
+      "samay_lagta_hai_hinglish": "Agar pehle se document hai: turant. Naya banwana ho to 60-90 din (Aadhaar ke liye)",
+      "samay_lagta_hai_en": "Instant if a document already exists. 60-90 days if a new one must be made (for Aadhaar)"
+    }
+  ]
+}

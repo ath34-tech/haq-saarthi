@@ -1,0 +1,13 @@
+.env
+.env.local
+.env.*.local
+*.db
+__pycache__/
+*.pyc
+venv/
+.venv/
+pending_scheme_changes.json
+
+# Worker-uploaded documents are user data, not source -- never commit these
+data/uploads/*
+!data/uploads/.gitkeep
